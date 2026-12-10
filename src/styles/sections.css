@@ -1017,18 +1017,12 @@
   .work-grid {
     grid-template-columns: repeat(6, 1fr);
   }
-  /* Ritmo asimétrico: 2 grandes, 3 medianos, 2 grandes */
-  .work-grid > *:nth-child(1),
-  .work-grid > *:nth-child(2) {
-    grid-column: span 3;
-  }
-  .work-grid > *:nth-child(3),
-  .work-grid > *:nth-child(4),
-  .work-grid > *:nth-child(5) {
+  /* Ritmo asimétrico que se repite cada cinco: 2 grandes, 3 medianos */
+  .work-grid > * {
     grid-column: span 2;
   }
-  .work-grid > *:nth-child(6),
-  .work-grid > *:nth-child(7) {
+  .work-grid > *:nth-child(5n + 1),
+  .work-grid > *:nth-child(5n + 2) {
     grid-column: span 3;
   }
 }
