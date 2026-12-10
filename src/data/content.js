@@ -20,8 +20,41 @@ export const PROFILE = {
   photoFace: '/retrato-cara.webp'
 };
 
-/* Orden = orden en el grid. Diez, en dos tandas de 2 grandes + 3 medianas. */
+/* Orden = orden en el grid. Los cuatro primeros son los fuertes y van en tarjeta grande (2 + 2); los otros seis, medianos (3 + 3). */
 export const PROJECTS = [
+  {
+    id: 'detallazo',
+    name: 'Detallazo',
+    years: '2026 →',
+    image: '/project-detallazo.webp',
+    href: 'https://detallazo.zakumistudio.com',
+    repo: null,
+    confidential: false,
+    accent: '#b5432e',
+    tech: ['Next.js 16', 'React 19', 'Tailwind 4', 'Supabase', 'Claude', 'Wompi', 'ElevenLabs', 'Resend']
+  },
+  {
+    id: 'luci',
+    name: 'LUCI',
+    years: '2026',
+    image: '/project-luci.webp',
+    href: 'https://luci.education',
+    repo: null,
+    confidential: true,
+    accent: '#8ea8d8',
+    tech: ['React', 'Vite', 'Supabase', 'ElevenLabs', 'Twilio', 'Edge Functions', 'Deno', 'PostgreSQL']
+  },
+  {
+    id: 'nebula',
+    name: 'Nebula · Scribe',
+    years: '2025 — 2026',
+    image: '/nebula-screenshot.webp',
+    href: 'https://nebula.med/',
+    repo: null,
+    confidential: true,
+    accent: '#4c6fff',
+    tech: ['TypeScript', 'NestJS', 'React', 'LangChain', 'Deepgram', 'Azure', 'FHIR / HL7', 'gRPC', 'PostgreSQL']
+  },
   {
     id: 'zakumi',
     name: 'Zakumi Estudio',
@@ -45,17 +78,6 @@ export const PROJECTS = [
     tech: ['WhatsApp Business', 'IA conversacional', 'CRM', 'TypeScript', 'Google Calendar', 'Instagram · Messenger']
   },
   {
-    id: 'detallazo',
-    name: 'Detallazo',
-    years: '2026 →',
-    image: '/project-detallazo.webp',
-    href: 'https://detallazo.zakumistudio.com',
-    repo: null,
-    confidential: false,
-    accent: '#b5432e',
-    tech: ['Next.js 16', 'React 19', 'Tailwind 4', 'Supabase', 'Claude', 'Wompi', 'ElevenLabs', 'Resend']
-  },
-  {
     id: 'colvag',
     name: 'Colvag Security',
     years: '2026',
@@ -76,28 +98,6 @@ export const PROJECTS = [
     confidential: false,
     accent: '#e8a13a',
     tech: ['Vite', 'React 19', 'TypeScript', 'Tailwind 4', 'Motion', 'Vercel']
-  },
-  {
-    id: 'luci',
-    name: 'LUCI',
-    years: '2026',
-    image: '/project-luci.webp',
-    href: 'https://luci.education',
-    repo: null,
-    confidential: true,
-    accent: '#8ea8d8',
-    tech: ['React', 'Vite', 'Supabase', 'ElevenLabs', 'Twilio', 'Edge Functions', 'Deno', 'PostgreSQL']
-  },
-  {
-    id: 'nebula',
-    name: 'Nebula · Scribe',
-    years: '2025 — 2026',
-    image: '/nebula-screenshot.webp',
-    href: 'https://nebula.med/',
-    repo: null,
-    confidential: true,
-    accent: '#4c6fff',
-    tech: ['TypeScript', 'NestJS', 'React', 'LangChain', 'Deepgram', 'Azure', 'FHIR / HL7', 'gRPC', 'PostgreSQL']
   },
   {
     id: 'majo',

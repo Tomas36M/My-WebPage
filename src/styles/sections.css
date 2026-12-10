@@ -1017,12 +1017,11 @@
   .work-grid {
     grid-template-columns: repeat(6, 1fr);
   }
-  /* Ritmo asimétrico que se repite cada cinco: 2 grandes, 3 medianos */
+  /* Los cuatro primeros, grandes (2 + 2); el resto, medianos (3 + 3) */
   .work-grid > * {
     grid-column: span 2;
   }
-  .work-grid > *:nth-child(5n + 1),
-  .work-grid > *:nth-child(5n + 2) {
+  .work-grid > *:nth-child(-n + 4) {
     grid-column: span 3;
   }
 }
