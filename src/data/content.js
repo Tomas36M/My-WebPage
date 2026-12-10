@@ -13,11 +13,11 @@ export const PROFILE = {
   site: 'https://www.tomasmunevaresca.com',
   cv: '/cv.pdf',
   location: 'Bogotá, Colombia',
-  /* Retrato 4:5 con su fondo original; el hero funde los bordes con CSS. */
-  photo: '/retrato.webp',
-  photoSmall: '/retrato-600.webp',
+  /* Retrato 4:5 con su fondo; el hero funde los bordes con CSS. */
+  photo: '/retrato-2026.webp',
+  photoSmall: '/retrato-2026-600.webp',
   /* Recorte cerrado a la cara, para la tarjeta de contacto. */
-  photoFace: '/retrato-cara.webp'
+  photoFace: '/retrato-2026-cara.webp'
 };
 
 /* Orden = orden en el grid. Los cuatro primeros son los fuertes y van en tarjeta grande (2 + 2); los otros seis, medianos (3 + 3). */
