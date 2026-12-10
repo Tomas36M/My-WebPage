@@ -20,18 +20,62 @@ export const PROFILE = {
   photoFace: '/retrato-cara.webp'
 };
 
-/* Orden = orden en el grid. Los 7 que venden. Las posiciones 1-2 y 6-7 son tarjeta grande. */
+/* Orden = orden en el grid. Diez, en dos tandas de 2 grandes + 3 medianas. */
 export const PROJECTS = [
   {
-    id: 'daleen',
-    name: 'Daleen',
+    id: 'zakumi',
+    name: 'Zakumi Estudio',
     years: '2026 →',
-    image: '/project-daleen.webp',
-    href: 'https://daleen.vercel.app',
+    image: '/project-zakumi.webp',
+    href: 'https://zakumistudio.com',
+    repo: null,
+    confidential: false,
+    accent: '#db5227',
+    tech: ['Next.js 16', 'TypeScript', 'Supabase', 'Claude', 'Google Places', 'GSAP', 'Vercel']
+  },
+  {
+    id: 'vanti',
+    name: 'Vanti · Vantia Seguros',
+    years: '2026',
+    image: '/project-vanti.webp',
+    href: null,
     repo: null,
     confidential: true,
-    accent: '#7b61ff',
-    tech: ['Next.js 16', 'TypeScript', 'API REST', 'Claude', 'WhatsApp Business', 'WebGL', 'Vitest', 'Vercel']
+    accent: '#25d366',
+    tech: ['WhatsApp Business', 'IA conversacional', 'CRM', 'TypeScript', 'Google Calendar', 'Instagram · Messenger']
+  },
+  {
+    id: 'detallazo',
+    name: 'Detallazo',
+    years: '2026 →',
+    image: '/project-detallazo.webp',
+    href: 'https://detallazo.zakumistudio.com',
+    repo: null,
+    confidential: false,
+    accent: '#b5432e',
+    tech: ['Next.js 16', 'React 19', 'Tailwind 4', 'Supabase', 'Claude', 'Wompi', 'ElevenLabs', 'Resend']
+  },
+  {
+    id: 'colvag',
+    name: 'Colvag Security',
+    years: '2026',
+    image: '/project-colvag.webp',
+    href: 'https://colvagsecurity.com',
+    repo: null,
+    confidential: false,
+    accent: '#ef4444',
+    tech: ['Next.js 16', 'TypeScript', 'Tailwind 4', 'WebGL', 'Canvas', 'Vercel']
+  },
+  {
+    id: 'casaYambu',
+    name: 'Casa Yambú',
+    years: '2026',
+    image: '/project-casa-yambu.webp',
+    href: 'https://casa-yambu.vercel.app',
+    repo: null,
+    confidential: false,
+    accent: '#e8a13a',
+    tech: ['Vite', 'React 19', 'TypeScript', 'Tailwind 4', 'Motion', 'Vercel']
   },
   {
     id: 'luci',
@@ -56,6 +100,17 @@ export const PROJECTS = [
     tech: ['TypeScript', 'NestJS', 'React', 'LangChain', 'Deepgram', 'Azure', 'FHIR / HL7', 'gRPC', 'PostgreSQL']
   },
   {
+    id: 'majo',
+    name: 'Latino Business Accelerator',
+    years: '2026',
+    image: '/project-majo.webp',
+    href: 'https://majosatizabal.com',
+    repo: null,
+    confidential: false,
+    accent: '#d4a853',
+    tech: ['HTML y CSS propios', 'JavaScript', 'Skool', 'CRM', 'Webhooks', 'Automatizaciones']
+  },
+  {
     id: 'moduleFlow',
     name: 'Module Flow Engine',
     years: '2026',
@@ -76,28 +131,6 @@ export const PROJECTS = [
     confidential: true,
     accent: '#22d3ee',
     tech: ['TanStack Start', 'React 19', 'Tailwind 4', 'Supabase', 'RLS', 'Edge Functions', 'IA generativa']
-  },
-  {
-    id: 'medispro',
-    name: 'Medispro',
-    years: '2026',
-    image: '/project-medispro.webp',
-    href: 'https://medispro.com.co',
-    repo: null,
-    confidential: false,
-    accent: '#dc1e3f',
-    tech: ['Next.js 14', 'TypeScript', 'CSS propio', 'Vercel', 'SEO técnico']
-  },
-  {
-    id: 'crowdi',
-    name: 'Crowdi',
-    years: '2025',
-    image: '/crowdi-screenshot.webp',
-    href: 'https://crowdi.ar/',
-    repo: null,
-    confidential: true,
-    accent: '#22c55e',
-    tech: ['React', 'TypeScript', 'Next.js', 'Tailwind CSS', 'PostgreSQL']
   }
 ];
 
@@ -109,7 +142,7 @@ export const ORGS = [
   { name: 'Tether Education', logo: '/logos/tethered.svg' },
   { name: 'Nebula Medical', logo: '/logos/nebula.webp' },
   { name: 'Crowdi', logo: '/logos/crowdi-mark.webp' },
-  { name: 'Daleen', logo: '/logos/daleen.svg' }
+  { name: 'Zakumi Estudio', logo: '/logos/zakumi.webp' }
 ];
 
 export const STACK = [
@@ -146,7 +179,7 @@ export const content = {
     meta: {
       title: 'Tomás Munévar — Full Stack & AI Engineer',
       description:
-        'CTO de Daleen. Cuatro años largos construyendo producto con IA: agentes de WhatsApp y de voz, CRM, plataformas para salud y educación, y la infraestructura que los sostiene. Desde Bogotá.'
+        'Fundador de Zakumi Estudio. Cuatro años largos construyendo producto con IA: agentes de WhatsApp y de voz, CRM, sitios web, plataformas para salud y educación, y la infraestructura que los sostiene. Desde Bogotá.'
     },
 
     nav: {
@@ -159,12 +192,12 @@ export const content = {
     },
 
     hero: {
-      eyebrow: 'CTO · IA · Producto',
+      eyebrow: 'Fundador · IA · Producto',
       titleA: 'Construyo la IA y el software que ',
       titleAccent: 'hacen crecer negocios.',
       titleB: '',
-      roles: ['CTO · Daleen', 'AI / LLM Engineer', 'Full Stack Engineer'],
-      lede: 'Cuatro años largos construyendo producto de punta a punta. Hoy soy CTO de Daleen: llevo el CRM, los agentes de IA por WhatsApp y el software de más de 25 negocios en Colombia, Panamá y Estados Unidos. Antes construí plataformas de IA para salud y educación con Nebula, ConsiliumBots y la Pontificia Universidad Javeriana.',
+      roles: ['Fundador · Zakumi Estudio', 'AI / LLM Engineer', 'Full Stack Engineer'],
+      lede: 'Cuatro años largos construyendo producto de punta a punta. Hoy dirijo Zakumi Estudio, mi agencia de software: agentes de IA por WhatsApp, sitios web y CRM para negocios en Colombia y Estados Unidos. Antes construí plataformas de IA para salud y educación con Nebula, ConsiliumBots y la Pontificia Universidad Javeriana.',
       ctaWork: 'Ver el trabajo',
       ctaTalk: 'Hablemos',
       available: 'Abierto a roles senior · remoto',
@@ -187,20 +220,20 @@ export const content = {
         'Un agente que atiende por WhatsApp a los clientes de una aseguradora y les agenda la cita. Un agente que llama por teléfono y actualiza una base de datos. Un sistema que convierte una consulta médica en una nota clínica. Un constructor de encuestas detrás de una investigación de Yale con la Javeriana. Escribo el código y además decido qué hay que construir: elijo la tecnología después de entender el problema, nunca antes.',
       body: [
         'Soy ingeniero full stack especializado en TypeScript y en llevar modelos de lenguaje a producción de verdad: con límites de gasto, trazas, versionado de prompts, permisos por fila y un plan para cuando el proveedor se cae.',
-        'He trabajado en salud digital (FHIR/HL7, transcripción clínica), en investigación educativa con universidades e instituciones públicas, en fintech y en mi propia empresa, Zakumi Estudio, que hoy es parte de Daleen. En todos los casos me tocó lo mismo: entender el negocio, decidir la arquitectura, escribirla y sostenerla.',
+        'He trabajado en salud digital (FHIR/HL7, transcripción clínica), en investigación educativa con universidades e instituciones públicas, en fintech y en mi propia empresa, Zakumi Estudio. En todos los casos me tocó lo mismo: entender el negocio, decidir la arquitectura, escribirla y sostenerla.',
         'Escribo, documento y dejo el trabajo listo para que otro lo tome. Español nativo, inglés C1.'
       ],
       nowLabel: 'Ahora mismo',
       now: [
         'Un agente de IA que atiende por WhatsApp a los clientes de una aseguradora, incluidos los reportes de siniestro.',
-        'El portal propio de Daleen CRM: un solo acceso para la agencia y sus 29 negocios.',
-        'Automatizaciones de venta para los clientes de Daleen: compras, carritos abandonados y avisos de leads nuevos.'
+        'Detallazo, un producto propio: regalos web con cartas escritas por IA y pago en línea.',
+        'Sitios y automatizaciones de venta para los clientes de Zakumi Estudio.'
       ],
       factsLabel: 'Datos',
       facts: [
         ['Base', 'Bogotá, Colombia · remoto'],
         ['Idiomas', 'Español nativo · Inglés C1'],
-        ['Hoy', 'CTO de Daleen'],
+        ['Hoy', 'Fundador de Zakumi Estudio'],
         ['Disponible', 'Roles senior full stack / IA']
       ]
     },
@@ -226,7 +259,7 @@ export const content = {
         },
         {
           title: 'Criterio de producto y liderazgo',
-          body: 'Hoy dirijo la tecnología de Daleen. Specs, ADRs e issues listos para que otro los tome. He llevado pivotes completos de producto junto a fundadores e investigadores, y he sido el puente entre el equipo técnico y quien firma el cheque.',
+          body: 'Hoy dirijo Zakumi Estudio, mi agencia de software. Specs, ADRs e issues listos para que otro los tome. He llevado pivotes completos de producto junto a fundadores e investigadores, y he sido el puente entre el equipo técnico y quien firma el cheque.',
           tags: ['PRDs', 'ADRs', 'Discovery', 'Mentoría', 'Trato con cliente']
         }
       ]
@@ -234,7 +267,7 @@ export const content = {
 
     work: {
       eyebrow: 'Trabajo seleccionado',
-      title: 'Siete que valen la pena contar.',
+      title: 'Diez que valen la pena contar.',
       subtitle: 'Algunas son código propietario: cuento lo que puedo contar.',
       viewCase: 'Ver el caso',
       visit: 'Visitar sitio',
@@ -298,42 +331,81 @@ export const content = {
           'Buckets privados por colegio, URLs firmadas, validación de correo y confirmación de celular por código.'
         ]
       },
-      daleen: {
-        role: 'CTO',
-        tagline: 'CRM, agentes de IA y software para negocios',
+      zakumi: {
+        role: 'Fundador · Ingeniero principal',
+        tagline: 'Agencia de software AI-first',
         summary:
-          'Daleen vende CRM, agentes de IA y software a medida a más de 25 negocios en Colombia, Panamá y Estados Unidos. En septiembre de 2026 mi empresa, Zakumi Estudio, se fusionó con Daleen: sus agentes de WhatsApp y voz son hoy el motor del asistente de IA, y yo llevo la tecnología.',
+          'Mi propia empresa: agentes de IA que venden y atienden por WhatsApp, sitios web y el panel donde se prospecta, se cobra y se opera todo.',
         highlights: [
-          'Portal propio sobre Daleen CRM: se entra con el correo del CRM y un código de 6 dígitos, la sesión vive en una cookie cifrada y no hay base de datos propia. La agencia ve los 29 negocios; cada cliente, solo los suyos y solo los módulos que tiene habilitados.',
-          'Agente de IA por WhatsApp para una aseguradora, en producción: cotiza, pide los datos en un solo mensaje, guía el reporte de siniestros por 13 ramos con un flujo de cinco pasos y agenda citas por Google Meet en el calendario del CRM.',
+          'Agente de WhatsApp con Claude, desplegado y atendiendo negocios reales.',
+          'Centro de control con mapa de prospección sobre Google Places y CRM con pipeline y notas automáticas por trigger de base de datos.',
+          'Consola de bots: editor de prompts con diff lado a lado y rollback, chat de pruebas, semáforo de salud y apagado de emergencia.',
+          'Ficha 360 del cliente con ingreso recurrente, productos contratados y motor de upsell.',
+          'Negocio registrado en la Cámara de Comercio de Bogotá. Diseño, marca y landing con GSAP también míos.'
+        ]
+      },
+      vanti: {
+        role: 'Diseño y construcción del agente',
+        tagline: 'Agente de IA por WhatsApp para una corredora de seguros',
+        summary:
+          'Vanti atiende a los clientes de Vantia Seguros por WhatsApp: cotiza, guía el reporte de siniestros y agenda la cita con un asesor. En Instagram, Facebook y la web informa y capta el contacto.',
+        highlights: [
+          'En producción sobre la IA conversacional del CRM de la corredora: pide los datos en un solo mensaje y los deja guardados en la ficha del contacto.',
+          'Reporte de siniestros por 13 ramos con un flujo de cinco pasos.',
+          'Agenda citas por Google Meet respetando el calendario del asesor.',
           'Pausa por humano: si un asesor contesta desde su celular, el bot se aparta 12 horas. El CRM no lo detecta con WhatsApp en coexistencia, así que lo resolví con código propio dentro de sus flujos de automatización.',
-          'Ventas automáticas para una marca de cursos en línea: cada compra o carrito abandonado en Hotmart crea el contacto en el CRM, lo etiqueta y dispara el correo que corresponde.',
-          'El sitio nuevo de Daleen en Next.js: efectos WebGL hechos a mano, tres temas, buscador de dominios real (DNS con respaldo RDAP) y un formulario que deja el lead en el CRM. Lighthouse 95 · 96 · 100 · 100.'
+          'Aviso de lead nuevo al equipo por correo y por WhatsApp, solo cuando el contacto ya dejó sus datos.'
         ]
       },
-      medispro: {
-        role: 'Freelance — diseño y desarrollo',
-        tagline: 'Comercio B2B de insumos médicos',
+      detallazo: {
+        role: 'Fundador · diseño y desarrollo',
+        tagline: 'Regalos web: una carta con fotos que se abre en el celular',
         summary:
-          'Distribuidor de insumos, equipos y mantenimiento biomédico para instituciones de salud en Colombia. Sistema de diseño propio, cero plantillas.',
+          'Un producto propio. La persona cuenta para quién es y qué quiere decir, sube sus fotos, Claude escribe la carta, ve una vista previa gratis y paga en línea. Recibe un enlace y un código QR para mandarlo por WhatsApp.',
         highlights: [
-          'Sistema editorial propio en CSS a mano: Space Grotesk, DM Sans y JetBrains Mono, sin frameworks de UI.',
-          'Hero slider a sangre completa con crossfade, Ken Burns y respeto por prefers-reduced-motion.',
-          'Catálogo con cuentas institucionales, carrito y panel privado del cliente.',
-          'Dominio, DNS, despliegue en Vercel, Search Console e indexación: entregado funcionando, no entregado en un ZIP.'
+          'El modelo devuelve JSON validado, nunca HTML, y se pinta sobre plantillas hechas a mano: un sobre con sello, una torta a la que se le soplan las velas, una ventana donde nieva.',
+          'Vista previa gratis sin filtrar lo que todavía no se ha pagado: lo velado no viaja al navegador.',
+          'Pagos con Wompi de punta a punta, sin registro: el comprador solo deja su correo.',
+          'Carta narrada con voz de ElevenLabs en el plan Premium.',
+          'SEO técnico, sitemap y medición de anuncios solo con consentimiento de cookies.'
         ]
       },
-      crowdi: {
-        role: 'Frontend Engineer',
-        tagline: 'Fraccionamiento inmobiliario',
+      colvag: {
+        role: 'Diseño y desarrollo',
+        tagline: 'Sitio para una empresa de seguridad electrónica',
         summary:
-          'Plataforma fintech que digitaliza y fracciona proyectos inmobiliarios en Latinoamérica para abrirlos a nuevos inversionistas.',
+          'Landing en blanco y negro para una empresa que instala cámaras, grabadores y redes en conjuntos, parqueaderos y bodegas en Bogotá. El único color es el punto rojo de REC.',
         highlights: [
-          'Flujos de inversión y onboarding de usuarios, íntegramente remotos.',
-          'Firma digital de contratos y gestión de proyectos por desarrollador.',
-          'Interfaz en React y TypeScript con Tailwind, pensada para cumplimiento normativo distinto en cada país.'
+          'Una cámara en WebGL que mira al cursor, cierra el diafragma y viaja con el scroll por toda la página.',
+          'Muro de 12 cámaras dibujadas en canvas y recorrido de seis servicios con piezas propias: rack, red PoE y celular con las señales.',
+          'Formulario que arma el mensaje y abre WhatsApp, sin guardar datos.',
+          'Dominio, DNS y despliegue: entregado funcionando en colvagsecurity.com.'
         ]
-      }
+      },
+      casaYambu: {
+        role: 'Diseño y desarrollo',
+        tagline: 'Sitio para una casa de talleres y eventos',
+        summary:
+          'Casa Yambú es una casa de talleres, salones y eventos en Bogotá. Le construí el sitio completo: talleres, salones en alquiler, nutrición, agenda y precios.',
+        highlights: [
+          'Sistema visual propio, con ilustración y movimiento, hecho a la medida de la casa y no sobre una plantilla.',
+          'Contenido en un solo archivo de datos para que cambiar una fecha o un precio no implique tocar componentes.',
+          'Contacto que abre WhatsApp con el mensaje ya armado.',
+          'React 19, TypeScript y Tailwind 4, desplegado en Vercel.'
+        ]
+      },
+      majo: {
+        role: 'Desarrollo web y automatización',
+        tagline: 'Landing, comunidad y automatizaciones para una aceleradora de empresarios',
+        summary:
+          'Latino Business Accelerator, de Majo Satizábal: un programa de 12 meses para fundadores latinos. Hice la landing, el formulario de aplicación, la comunidad en Skool y las automatizaciones del CRM.',
+        highlights: [
+          'Landing en HTML y CSS propios con un formulario de aplicación de seis pasos que prellena la cita de la sesión de descubrimiento.',
+          'Comunidad en Skool montada de cero: cursos, 18 lecciones migradas con sus adjuntos y categorías del feed.',
+          'Test de diagnóstico conectado al CRM por webhook: crea el contacto, lo etiqueta y lo segmenta según el puntaje.',
+          'Flujo de salud de la cuenta de correo: detecta rebotes y deja de escribirles.'
+        ]
+      },
     },
 
     experience: {
@@ -343,12 +415,12 @@ export const content = {
       items: [
         {
           period: '2026 — hoy',
-          logo: '/logos/daleen.svg',
-          org: 'Daleen',
-          note: 'Grupo MindMarks · antes Zakumi Estudio',
-          role: 'CTO',
-          body: 'Fundé Zakumi Estudio en junio de 2026 y en septiembre se fusionó con Daleen. Llevo la tecnología: el portal sobre el CRM de 29 negocios, los agentes de IA por WhatsApp que atienden clientes reales y el sitio nuevo.',
-          tags: ['Next.js', 'Claude', 'Daleen CRM', 'WhatsApp']
+          logo: '/logos/zakumi.webp',
+          org: 'Zakumi Estudio',
+          note: 'empresa propia',
+          role: 'Fundador · Ingeniero principal',
+          body: 'Mi agencia de software. Agentes de IA por WhatsApp, sitios web y CRM para negocios: una corredora de seguros, una aceleradora de empresarios, una empresa de seguridad electrónica y una casa de talleres. Y un producto propio, Detallazo.',
+          tags: ['Next.js', 'Claude', 'Supabase', 'WhatsApp']
         },
         {
           period: '2026',
@@ -430,8 +502,10 @@ export const content = {
     other: {
       eyebrow: 'Además',
       title: 'Otros trabajos.',
-      subtitle: 'Proyectos anteriores, en su mayoría freelance. Cortos de contar, útiles de mostrar.',
+      subtitle: 'Más proyectos, en su mayoría freelance. Cortos de contar, útiles de mostrar.',
       items: [
+        { name: 'Medispro', detail: 'Comercio B2B de insumos médicos, con sistema de diseño propio', href: 'https://medispro.com.co', year: '2026' },
+        { name: 'Crowdi', detail: 'Interfaz de una fintech de fraccionamiento inmobiliario', href: 'https://crowdi.ar/', year: '2025' },
         { name: 'DentalVets', detail: 'Landing para servicio veterinario odontológico', href: 'https://dentalvets.com.co/', year: '2025' },
         { name: 'Gestocker', detail: 'Gestión de inventario y ventas', href: 'https://ge-stocker.vercel.app/', year: '2025' },
         { name: 'Portafolio de economista', detail: 'Sitio profesional en Next.js', href: 'https://www.isabelamunevar.com/', year: '2025' },
@@ -451,7 +525,7 @@ export const content = {
     },
 
     footer: {
-      tagline: 'CTO de Daleen · Full Stack & AI Engineer · Bogotá, Colombia',
+      tagline: 'Fundador de Zakumi Estudio · Full Stack & AI Engineer · Bogotá, Colombia',
       rights: 'Todos los derechos reservados.',
       built: 'Hecho con React, GSAP y React Bits.'
     }
@@ -463,7 +537,7 @@ export const content = {
     meta: {
       title: 'Tomás Munévar — Full Stack & AI Engineer',
       description:
-        'CTO at Daleen. Four-plus years building AI products: WhatsApp and voice agents, CRM, health and education platforms, and the infrastructure that keeps them up. Based in Bogotá.'
+        'Founder of Zakumi Estudio. Four-plus years building AI products: WhatsApp and voice agents, CRM, websites, health and education platforms, and the infrastructure that keeps them up. Based in Bogotá.'
     },
 
     nav: {
@@ -476,12 +550,12 @@ export const content = {
     },
 
     hero: {
-      eyebrow: 'CTO · AI · Product',
+      eyebrow: 'Founder · AI · Product',
       titleA: 'I build the AI and software that ',
       titleAccent: 'help businesses grow.',
       titleB: '',
-      roles: ['CTO · Daleen', 'AI / LLM Engineer', 'Full Stack Engineer'],
-      lede: 'Four-plus years building product end to end. Today I am CTO at Daleen, where I run the CRM, the WhatsApp AI agents and the software behind 25+ businesses in Colombia, Panama and the United States. Before that I built AI platforms for health and education with Nebula, ConsiliumBots and Pontificia Universidad Javeriana.',
+      roles: ['Founder · Zakumi Estudio', 'AI / LLM Engineer', 'Full Stack Engineer'],
+      lede: 'Four-plus years building product end to end. Today I run Zakumi Estudio, my software agency: WhatsApp AI agents, websites and CRM for businesses in Colombia and the United States. Before that I built AI platforms for health and education with Nebula, ConsiliumBots and Pontificia Universidad Javeriana.',
       ctaWork: 'See the work',
       ctaTalk: "Let's talk",
       available: 'Open to senior roles · remote',
@@ -504,20 +578,20 @@ export const content = {
         'An agent that serves an insurance broker’s customers over WhatsApp and books their appointment. An agent that calls people on the phone and updates a database. A system that turns a doctor visit into a clinical note. A survey engine behind a Yale research study with Universidad Javeriana. I write the code, and I also decide what needs building: I pick the technology after I understand the problem, never before.',
       body: [
         'I am a full stack engineer specialised in TypeScript and in taking language models to real production: with spend caps, traces, prompt versioning, row-level permissions and a plan for when the provider goes down.',
-        'I have worked in digital health (FHIR/HL7, clinical transcription), in education research with universities and public institutions, in fintech, and in my own company, Zakumi Estudio, which is now part of Daleen. Every time the job was the same: understand the business, decide the architecture, write it, keep it alive.',
+        'I have worked in digital health (FHIR/HL7, clinical transcription), in education research with universities and public institutions, in fintech, and in my own company, Zakumi Estudio. Every time the job was the same: understand the business, decide the architecture, write it, keep it alive.',
         'I write things down, document them and leave the work ready for someone else to pick up. Native Spanish, C1 English.'
       ],
       nowLabel: 'Right now',
       now: [
         'An AI agent that serves an insurance broker’s customers over WhatsApp, claims included.',
-        'The Daleen CRM portal: one login for the agency and its 29 businesses.',
-        'Sales automations for Daleen clients: purchases, abandoned carts and new-lead alerts.'
+        'Detallazo, a product of my own: web gifts with AI-written letters and online payment.',
+        'Websites and sales automations for Zakumi Estudio clients.'
       ],
       factsLabel: 'Facts',
       facts: [
         ['Based in', 'Bogotá, Colombia · remote'],
         ['Languages', 'Spanish native · English C1'],
-        ['Now', 'CTO at Daleen'],
+        ['Now', 'Founder of Zakumi Estudio'],
         ['Available for', 'Senior full stack / AI roles']
       ]
     },
@@ -543,7 +617,7 @@ export const content = {
         },
         {
           title: 'Product judgment and leadership',
-          body: 'Today I run technology at Daleen. Specs, ADRs and issues ready for someone else to pick up. I have led full product pivots alongside founders and researchers, and been the bridge between the engineering team and whoever signs the cheque.',
+          body: 'Today I run Zakumi Estudio, my software agency. Specs, ADRs and issues ready for someone else to pick up. I have led full product pivots alongside founders and researchers, and been the bridge between the engineering team and whoever signs the cheque.',
           tags: ['PRDs', 'ADRs', 'Discovery', 'Mentoring', 'Client-facing']
         }
       ]
@@ -551,7 +625,7 @@ export const content = {
 
     work: {
       eyebrow: 'Selected work',
-      title: 'Seven worth talking about.',
+      title: 'Ten worth talking about.',
       subtitle: 'Some are proprietary — I tell what I can tell.',
       viewCase: 'Read the case',
       visit: 'Visit site',
@@ -615,42 +689,81 @@ export const content = {
           'Private per-school buckets, signed URLs, email validation and phone confirmation by code.'
         ]
       },
-      daleen: {
-        role: 'CTO',
-        tagline: 'CRM, AI agents and software for businesses',
+      zakumi: {
+        role: 'Founder · Principal engineer',
+        tagline: 'AI-first software agency',
         summary:
-          'Daleen sells CRM, AI agents and custom software to 25+ businesses in Colombia, Panama and the United States. In September 2026 my company, Zakumi Estudio, merged into Daleen: its WhatsApp and voice agents now power the AI assistant, and I run the technology.',
+          'My own company: AI agents that sell and support over WhatsApp, websites, and the admin panel where prospecting, billing and operations happen.',
         highlights: [
-          'A custom portal on top of Daleen CRM: you sign in with your CRM email and a 6-digit code, the session lives in an encrypted cookie, and there is no database of our own. The agency sees all 29 businesses; each client sees only theirs, and only the modules they have enabled.',
-          'A WhatsApp AI agent for an insurance broker, in production: it quotes, asks for the data in a single message, walks customers through claims across 13 lines with a five-step flow, and books Google Meet appointments in the CRM calendar.',
+          'WhatsApp agent powered by Claude, deployed and handling real businesses.',
+          'Control centre with a Google Places prospecting map and a CRM whose pipeline writes automatic notes via database triggers.',
+          'Bot console: prompt editor with side-by-side diff and rollback, test chat, health indicator and emergency shutdown.',
+          'Customer 360 view with recurring revenue, contracted products and an upsell engine.',
+          'Registered business in Bogotá. Brand, design and GSAP landing are mine too.'
+        ]
+      },
+      vanti: {
+        role: 'Agent design and build',
+        tagline: 'WhatsApp AI agent for an insurance broker',
+        summary:
+          'Vanti serves Vantia Seguros customers over WhatsApp: it quotes, walks them through claims and books the call with an advisor. On Instagram, Facebook and the website it informs and captures the contact.',
+        highlights: [
+          'In production on the conversational AI of the broker’s CRM: it asks for the data in a single message and saves it to the contact record.',
+          'Claims reporting across 13 insurance lines with a five-step flow.',
+          'Books Google Meet appointments around the advisor’s calendar.',
           'Human handoff: when an advisor replies from their phone, the bot steps aside for 12 hours. The CRM cannot detect that with WhatsApp coexistence, so I solved it with custom code inside its automation workflows.',
-          'Automated sales for an online course brand: every Hotmart purchase or abandoned cart creates the contact in the CRM, tags it and triggers the right email.',
-          'Daleen’s new Next.js site: hand-built WebGL effects, three themes, a real domain search (DNS with RDAP fallback) and a form that lands the lead in the CRM. Lighthouse 95 · 96 · 100 · 100.'
+          'New-lead alerts to the team by email and WhatsApp, only once the contact has left their details.'
         ]
       },
-      medispro: {
-        role: 'Freelance — design and development',
-        tagline: 'B2B medical supplies commerce',
+      detallazo: {
+        role: 'Founder · design and development',
+        tagline: 'Web gifts: a letter with photos that opens on a phone',
         summary:
-          'Distributor of medical supplies, equipment and biomedical maintenance for Colombian health institutions. Custom design system, zero templates.',
+          'A product of my own. You say who it is for and what you want to say, upload your photos, Claude writes the letter, you see a free preview and pay online. You get a link and a QR code to send over WhatsApp.',
         highlights: [
-          'Hand-written editorial CSS system: Space Grotesk, DM Sans and JetBrains Mono, no UI framework.',
-          'Full-bleed hero slider with crossfade, Ken Burns and prefers-reduced-motion respected.',
-          'Catalogue with institutional accounts, cart and a private client dashboard.',
-          'Domain, DNS, Vercel deploy, Search Console and indexing: delivered running, not delivered as a ZIP.'
+          'The model returns validated JSON, never HTML, rendered on hand-built templates: a sealed envelope, a cake whose candles you blow out, a window where it snows.',
+          'Free preview that leaks nothing unpaid: the veiled content never reaches the browser.',
+          'End-to-end payments with Wompi and no sign-up: the buyer only leaves an email.',
+          'Narrated letter with an ElevenLabs voice on the Premium plan.',
+          'Technical SEO, sitemap, and ad measurement only after cookie consent.'
         ]
       },
-      crowdi: {
-        role: 'Frontend Engineer',
-        tagline: 'Real estate fractionalisation',
+      colvag: {
+        role: 'Design and development',
+        tagline: 'Website for an electronic security company',
         summary:
-          'A fintech platform that digitises and fractionalises real estate projects across Latin America to open them to new investors.',
+          'A black-and-white landing page for a company that installs cameras, recorders and networks in residential complexes, car parks and warehouses in Bogotá. The only colour is the red REC dot.',
         highlights: [
-          'Investment and onboarding flows, fully remote.',
-          'Digital contract signing and per-developer project management.',
-          'React and TypeScript interface with Tailwind, designed around per-country regulatory differences.'
+          'A WebGL camera that looks at the cursor, closes its iris and travels with the scroll across the page.',
+          'A wall of 12 cameras drawn on canvas and a six-service walkthrough with custom pieces: rack, PoE network and a phone with the feeds.',
+          'A form that builds the message and opens WhatsApp, storing no data.',
+          'Domain, DNS and deploy: delivered running at colvagsecurity.com.'
         ]
-      }
+      },
+      casaYambu: {
+        role: 'Design and development',
+        tagline: 'Website for a workshop and events house',
+        summary:
+          'Casa Yambú is a house for workshops, room rentals and events in Bogotá. I built the whole site: workshops, rooms, nutrition, schedule and pricing.',
+        highlights: [
+          'Its own visual system, with illustration and motion, made for the house rather than on a template.',
+          'Content in a single data file, so changing a date or a price never means touching components.',
+          'Contact that opens WhatsApp with the message already written.',
+          'React 19, TypeScript and Tailwind 4, deployed on Vercel.'
+        ]
+      },
+      majo: {
+        role: 'Web development and automation',
+        tagline: 'Landing page, community and automations for a founders’ accelerator',
+        summary:
+          'Latino Business Accelerator, by Majo Satizábal: a 12-month programme for Latino founders. I built the landing page, the application form, the Skool community and the CRM automations.',
+        highlights: [
+          'Landing page in hand-written HTML and CSS with a six-step application form that prefills the discovery-call booking.',
+          'Skool community set up from scratch: courses, 18 lessons migrated with their attachments, and feed categories.',
+          'Diagnostic test wired to the CRM by webhook: it creates the contact, tags it and segments it by score.',
+          'Email account-health workflow: it detects bounces and stops emailing them.'
+        ]
+      },
     },
 
     experience: {
@@ -660,12 +773,12 @@ export const content = {
       items: [
         {
           period: '2026 — now',
-          logo: '/logos/daleen.svg',
-          org: 'Daleen',
-          note: 'MindMarks group · formerly Zakumi Estudio',
-          role: 'CTO',
-          body: 'I founded Zakumi Estudio in June 2026 and in September it merged into Daleen. I run the technology: the portal on top of the CRM for 29 businesses, the WhatsApp AI agents serving real customers, and the new site.',
-          tags: ['Next.js', 'Claude', 'Daleen CRM', 'WhatsApp']
+          logo: '/logos/zakumi.webp',
+          org: 'Zakumi Estudio',
+          note: 'my own company',
+          role: 'Founder · Principal engineer',
+          body: 'My software agency. WhatsApp AI agents, websites and CRM for businesses: an insurance broker, a founders’ accelerator, an electronic security company and a workshop house. Plus a product of my own, Detallazo.',
+          tags: ['Next.js', 'Claude', 'Supabase', 'WhatsApp']
         },
         {
           period: '2026',
@@ -747,8 +860,10 @@ export const content = {
     other: {
       eyebrow: 'Also',
       title: 'Other work.',
-      subtitle: 'Earlier projects, mostly freelance. Short to tell, useful to show.',
+      subtitle: 'More projects, mostly freelance. Short to tell, useful to show.',
       items: [
+        { name: 'Medispro', detail: 'B2B medical supplies commerce, with its own design system', href: 'https://medispro.com.co', year: '2026' },
+        { name: 'Crowdi', detail: 'Interface for a real estate fractionalisation fintech', href: 'https://crowdi.ar/', year: '2025' },
         { name: 'DentalVets', detail: 'Landing page for a veterinary dental service', href: 'https://dentalvets.com.co/', year: '2025' },
         { name: 'Gestocker', detail: 'Inventory and sales management', href: 'https://ge-stocker.vercel.app/', year: '2025' },
         { name: 'Economist portfolio', detail: 'Professional site in Next.js', href: 'https://www.isabelamunevar.com/', year: '2025' },
@@ -768,7 +883,7 @@ export const content = {
     },
 
     footer: {
-      tagline: 'CTO at Daleen · Full Stack & AI Engineer · Bogotá, Colombia',
+      tagline: 'Founder of Zakumi Estudio · Full Stack & AI Engineer · Bogotá, Colombia',
       rights: 'All rights reserved.',
       built: 'Built with React, GSAP and React Bits.'
     }

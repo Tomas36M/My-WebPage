@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Tomás Munévar Escalante — Hoja de vida</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap"
+    rel="stylesheet" />
+  <style>
+    /* ============================================================
+       Hoja de vida de Tomás Munévar — versión en español.
+       Misma geometría y estilos que cv.html (réplica del original
+       hecho en Pages). Fuentes: Trebuchet MS Bold (nombre) + Carlito
+       (clon métrico de Calibri). Medidas en pt.
+       ============================================================ */
+
+    @page {
+      size: A4;
+      /* Los márgenes verticales van aquí y no en el contenedor: el padding de un
+         bloque se aplica una sola vez, así que la página 2 arrancaba pegada al
+         borde. Los laterales quedan en 0 para que las barras grises sigan
+         llegando a sangre. */
+      margin: 30pt 0 20pt;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    body {
+      font-family: 'Carlito', Calibri, sans-serif;
+      font-size: 11pt;
+      line-height: 14.3pt;
+      color: #000;
+      background: #fff;
+    }
+
+    .page {
+      width: 595.28pt;
+      padding: 0 49.7pt;
+    }
+
+    /* ---------- Encabezado ---------- */
+
+    .name {
+      font-family: 'Trebuchet MS', sans-serif;
+      font-weight: 700;
+      font-size: 24pt;
+      line-height: 27pt;
+      letter-spacing: 0.2pt;
+    }
+
+    .contact {
+      font-weight: 700;
+      font-size: 11pt;
+      line-height: 15pt;
+      letter-spacing: 0.1pt;
+    }
+
+    .role {
+      font-weight: 700;
+      font-size: 14pt;
+      line-height: 18pt;
+      letter-spacing: 0.9pt;
+      margin-top: 9pt;
+    }
+
+    .summary {
+      text-align: justify;
+      margin-top: 6pt;
+    }
+
+    /* ---------- Barra de sección ---------- */
+
+    .band {
+      background: #d9d9d9;
+      font-weight: 700;
+      font-size: 14pt;
+      line-height: 24pt;
+      letter-spacing: 0.9pt;
+      /* A sangre completa: se extiende sobre el margen de la página. */
+      margin: 10pt -49.7pt 0;
+      padding: 3pt 49.7pt 3pt 49.7pt;
+    }
+
+    .band + .entries {
+      margin-top: 11pt;
+    }
+
+    /* ---------- Entradas de experiencia / formación ---------- */
+
+    .entry {
+      margin-bottom: 6pt;
+      break-inside: avoid;
+    }
+
+    .entry__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12pt;
+      font-size: 12pt;
+      line-height: 16pt;
+      margin-left: -5pt;
+    }
+
+    .entry__title {
+      font-weight: 700;
+      letter-spacing: 0.5pt;
+    }
+
+    .entry__date {
+      white-space: nowrap;
+      letter-spacing: 0.5pt;
+    }
+
+    ul {
+      list-style: none;
+      margin-top: 3pt;
+    }
+
+    li {
+      position: relative;
+      padding-left: 19pt;
+      margin-left: 5pt;
+      text-align: justify;
+      line-height: 13.5pt;
+    }
+
+    li::before {
+      content: '';
+      position: absolute;
+      left: 6pt;
+      top: 6pt;
+      width: 4pt;
+      height: 4pt;
+      border-radius: 50%;
+      background: #000;
+    }
+
+    /* ---------- Referencias ---------- */
+
+    .refs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 7pt 22pt;
+      margin: 10pt 0 0 5pt;
+    }
+
+    .ref {
+      break-inside: avoid;
+      line-height: 13.5pt;
+    }
+
+    .ref__name {
+      display: block;
+      font-weight: 700;
+      font-size: 11pt;
+      letter-spacing: 0.3pt;
+    }
+
+    .ref__org {
+      display: block;
+      font-size: 10pt;
+      line-height: 12.5pt;
+    }
+
+    .ref__link {
+      display: block;
+      margin-top: 1.5pt;
+      font-size: 8pt;
+      line-height: 10pt;
+      color: #444;
+      text-decoration: none;
+      word-break: break-all;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+    <div class="name">TOMÁS MUNÉVAR ESCALANTE</div>
+    <div class="contact">Bogotá, Colombia | tomasmunevar36@gmail.com | www.tomasmunevaresca.com</div>
+
+    <div class="role">DESARROLLADOR FULL STACK</div>
+    <p class="summary">
+      Desarrollador Full Stack especializado en TypeScript (Next.js / NestJS / React) con más de 4 años de
+      experiencia profesional. Trayectoria comprobada en plataformas con IA: integraciones con LLM (LangChain,
+      OpenAI, Anthropic, Gemini), agentes de voz y transcripción (Deepgram, ElevenLabs) y pipelines de
+      procesamiento de documentos. Experiencia en infraestructura en la nube (Azure, AWS, GCP, Docker),
+      interoperabilidad en salud (FHIR/HL7) y pasarelas de pago. Disponible para nuevas oportunidades y
+      proyectos freelance.
+    </p>
+
+    <div class="band">EXPERIENCIA LABORAL</div>
+    <div class="entries">
+
+      <div class="entry">
+        <div class="entry__head">
+          <span class="entry__title">Fundador | Ingeniero Principal | Zakumi Estudio</span>
+          <span class="entry__date">Jun 2026 - Actualidad</span>
+        </div>
+        <ul>
+          <li>Dirijo mi propia agencia de software: agentes de IA por WhatsApp, sitios web y CRM para negocios en Colombia y Estados Unidos.</li>
+          <li>Llevé a producción un agente de IA por WhatsApp para una corredora de seguros: cotiza, guía siniestros de 13 ramos, agenda por Google Meet en el CRM y se aparta cuando contesta un asesor.</li>
+          <li>Construí y lancé Detallazo, un producto propio: regalos web interactivos con cartas escritas por Claude y pago en línea (Next.js 16, Supabase, Wompi).</li>
+          <li>Desarrollé el centro de control administrativo (Next.js 16, Supabase, Vercel): mapa de prospección con Google Places, CRM con notas automáticas y consola del bot con comparación de prompts y rollback.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry__head">
+          <span class="entry__title">Ingeniero Full Stack e IA | ConsiliumBots · Tether Education</span>
+          <span class="entry__date">Jun 2026 - Oct 2026</span>
+        </div>
+        <ul>
+          <li>Construí Module Flow Engine, constructor drag-and-drop de encuestas con lógica condicional (React, TypeScript, Firebase), y llevé a producción con él un instrumento de 42 módulos para un estudio de Yale junto con la Pontificia Universidad Javeriana.</li>
+          <li>Construí el pipeline de validación por voz de LUCI: agentes telefónicos de ElevenLabs que llaman a jardines infantiles, webhook post-llamada firmado con HMAC y despachador cron con límite diario.</li>
+          <li>Entregué la app de producto de Tether Studio (React 19, Supabase) con seguridad a nivel de fila por rol y edición de fotos con IA condicionada al consentimiento.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry__head">
+          <span class="entry__title">Desarrollador Full Stack | Product Manager | Nebula Medical</span>
+          <span class="entry__date">Ago 2025 - Abr 2026</span>
+        </div>
+        <ul>
+          <li>Construí Scribe, plataforma de documentación clínica con IA (Next.js App Router, React 19): múltiples LLM (OpenAI, Anthropic, Gemini) vía LangChain con trazas en LangSmith, transcripción de voz con Deepgram y extracción de datos estructurados desde PDF e imágenes.</li>
+          <li>Desarrollé la pasarela de pagos como microservicio (gRPC + Express) integrada con Stripe y Wompi, la exportación de datos de salud conforme a FHIR y los trabajos en segundo plano con Trigger.dev.</li>
+          <li>Gestioné la infraestructura en Azure (Blob Storage, Communication Email, Entra ID/MSAL y Clerk para SSO empresarial) con Docker y Terraform.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry__head">
+          <span class="entry__title">Desarrollador Frontend | Crowdi</span>
+          <span class="entry__date">Abr 2025 - Ago 2025</span>
+        </div>
+        <ul>
+          <li>Desarrollo de componentes de UI y páginas para una plataforma fintech con React y TypeScript.</li>
+          <li>Implementé interfaces responsivas siguiendo las especificaciones de diseño con Tailwind CSS.</li>
+          <li>Colaboré en un equipo ágil con ciclos de entrega iterativos y revisiones de código entre pares.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry__head">
+          <span class="entry__title">Desarrollador Backend (NESTJS) | Gestocker | Proyecto Colaborativo</span>
+          <span class="entry__date">Feb 2025 - Abr 2025</span>
+        </div>
+        <ul>
+          <li>Implementación de un sistema de roles y autenticación con JWT y OAuth2.0.</li>
+          <li>Integración segura de pagos con Stripe y notificaciones por correo con Nodemailer.</li>
+          <li>Documentación de la API con Swagger para una mejor mantenibilidad.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry__head">
+          <span class="entry__title">Asistente Docente | Soy Henry Bootcamp</span>
+          <span class="entry__date">Ene 2025 - May 2025</span>
+        </div>
+        <ul>
+          <li>Mentor técnico de estudiantes del bootcamp, resolviendo problemas con distintas tecnologías.</li>
+          <li>Liderazgo técnico · Comunicación clara · Depuración · Agile/Scrum · Enseñanza empática.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry__head">
+          <span class="entry__title">Desarrollador Frontend | MindMarks</span>
+          <span class="entry__date">Nov 2023 - Mar 2024</span>
+        </div>
+        <ul>
+          <li>Colaboré en un equipo ágil para construir un blog de finanzas para Davivienda.</li>
+          <li>Participé en revisiones de código y seguí prácticas de Git Flow para asegurar código limpio y versionado.</li>
+          <li>React, JavaScript, HTML5, CSS3, Git, Agile/Scrum</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="band">EDUCACIÓN</div>
+    <div class="entries">
+
+      <div class="entry">
+        <div class="entry__head">
+          <span class="entry__title">Computación en la Nube e IA | AWS entrena Bogotá</span>
+          <span class="entry__date">Jul 2026 - En curso</span>
+        </div>
+        <ul>
+          <li>Ruta AWS Cloud Practitioner Essentials. Programa de la Alcaldía de Bogotá con Amazon Web Services y UCompensar, con contenidos oficiales de AWS en computación en la nube e inteligencia artificial.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry__head">
+          <span class="entry__title">Desarrollador Full Stack | Henry Bootcamp</span>
+          <span class="entry__date">Nov 2024 - May 2025</span>
+        </div>
+        <ul>
+          <li>Dominé conceptos avanzados a lo largo de más de 800 horas intensivas de programación práctica</li>
+          <li>Construí aplicaciones listas para producción con MERN e integración de TypeScript</li>
+          <li>Implementé flujos de trabajo profesionales (Git, Agile, CI/CD) en proyectos en equipo</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry__head">
+          <span class="entry__title">Master en Coding | Dev.F</span>
+          <span class="entry__date">Ene 2021 - Ene 2022</span>
+        </div>
+        <ul>
+          <li>Aprendí conceptos fundamentales de programación mediante ejercicios prácticos</li>
+          <li>Desarrollé habilidades de resolución de problemas con algoritmos y estructuras de datos básicos</li>
+          <li>Adquirí experiencia de colaboración en sesiones de programación en pareja</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry__head">
+          <span class="entry__title">Certificado de Inglés C1 | CONINGLES</span>
+          <span class="entry__date">Feb 2015 – Feb 2017</span>
+        </div>
+        <ul>
+          <li>Adquirí un dominio integral de la gramática y el vocabulario del inglés, fortaleciendo mis capacidades lingüísticas tanto académicas como profesionales.</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="band">REFERENCIAS</div>
+    <div class="refs">
+      <div class="ref">
+        <span class="ref__name">Gloria Bernal, Ph.D.</span>
+        <span class="ref__org">Pontificia Universidad Javeriana</span>
+        <a class="ref__link" href="https://www.linkedin.com/in/gloria-luc%C3%ADa-bernal-nisperuza-ph-d-1569b334/">linkedin.com/in/gloria-lucía-bernal-nisperuza-ph-d-1569b334</a>
+      </div>
+      <div class="ref">
+        <span class="ref__name">Christopher Neilson</span>
+        <span class="ref__org">ConsiliumBots · Tether Education</span>
+        <a class="ref__link" href="https://www.linkedin.com/in/christopher-a-neilson/">linkedin.com/in/christopher-a-neilson</a>
+      </div>
+      <div class="ref">
+        <span class="ref__name">Victor Camacho</span>
+        <span class="ref__org">Nebula Medical</span>
+        <a class="ref__link" href="https://www.linkedin.com/in/victor-camacho-vicjustlikethat/">linkedin.com/in/victor-camacho-vicjustlikethat</a>
+      </div>
+      <div class="ref">
+        <span class="ref__name">Pablo Eitner</span>
+        <span class="ref__org">Crowdi</span>
+        <a class="ref__link" href="https://www.linkedin.com/in/pabloeitnermontanez/">linkedin.com/in/pabloeitnermontanez</a>
+      </div>
+      <div class="ref">
+        <span class="ref__name">Matias Camba</span>
+        <span class="ref__org">Soy Henry</span>
+        <a class="ref__link" href="https://www.linkedin.com/in/matiascamba/">linkedin.com/in/matiascamba</a>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
