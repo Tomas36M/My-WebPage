@@ -1013,11 +1013,18 @@
   }
 }
 
+/* A dos columnas, si el número de proyectos es impar el último ocupa toda la fila */
+@media (760px <= width < 1120px) {
+  .work-grid > *:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
 @media (min-width: 1120px) {
   .work-grid {
     grid-template-columns: repeat(6, 1fr);
   }
-  /* Los cuatro primeros, grandes (2 + 2); el resto, medianos (3 + 3) */
+  /* Los cuatro primeros, grandes (2 + 2); los otros tres, medianos (una fila de 3) */
   .work-grid > * {
     grid-column: span 2;
   }
