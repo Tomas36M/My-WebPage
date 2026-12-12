@@ -20,8 +20,19 @@ export const PROFILE = {
   photoFace: '/retrato-2026-cara.webp'
 };
 
-/* Orden = orden en el grid. Los cuatro primeros son los fuertes y van en tarjeta grande (2 + 2); los otros seis, medianos (3 + 3). */
+/* Orden = orden en el grid. Los cuatro primeros son los fuertes y van en tarjeta grande (2 + 2); los otros tres, medianos (3 en una fila). */
 export const PROJECTS = [
+  {
+    id: 'zakumi',
+    name: 'Zakumi Estudio',
+    years: '2026 →',
+    image: '/project-zakumi-2026.webp',
+    href: 'https://zakumistudio.com',
+    repo: null,
+    confidential: false,
+    accent: '#db5227',
+    tech: ['Next.js 16', 'TypeScript', 'Supabase', 'Claude', 'ElevenLabs', 'Google Places', 'GSAP', 'Vercel']
+  },
   {
     id: 'detallazo',
     name: 'Detallazo',
@@ -32,17 +43,6 @@ export const PROJECTS = [
     confidential: false,
     accent: '#b5432e',
     tech: ['Next.js 16', 'React 19', 'Tailwind 4', 'Supabase', 'Claude', 'Wompi', 'ElevenLabs', 'Resend']
-  },
-  {
-    id: 'luci',
-    name: 'LUCI',
-    years: '2026',
-    image: '/project-luci.webp',
-    href: 'https://luci.education',
-    repo: null,
-    confidential: true,
-    accent: '#8ea8d8',
-    tech: ['React', 'Vite', 'Supabase', 'ElevenLabs', 'Twilio', 'Edge Functions', 'Deno', 'PostgreSQL']
   },
   {
     id: 'nebula',
@@ -56,70 +56,26 @@ export const PROJECTS = [
     tech: ['TypeScript', 'NestJS', 'React', 'LangChain', 'Deepgram', 'Azure', 'FHIR / HL7', 'gRPC', 'PostgreSQL']
   },
   {
-    id: 'zakumi',
-    name: 'Zakumi Estudio',
-    years: '2026 →',
-    image: '/project-zakumi.webp',
-    href: 'https://zakumistudio.com',
+    id: 'luci',
+    name: 'LUCI',
+    years: '2026',
+    image: '/project-luci.webp',
+    href: 'https://luci.education',
     repo: null,
-    confidential: false,
-    accent: '#db5227',
-    tech: ['Next.js 16', 'TypeScript', 'Supabase', 'Claude', 'Google Places', 'GSAP', 'Vercel']
+    confidential: true,
+    accent: '#8ea8d8',
+    tech: ['React', 'Vite', 'Supabase', 'ElevenLabs', 'Twilio', 'Edge Functions', 'Deno', 'PostgreSQL']
   },
   {
     id: 'vanti',
     name: 'Vanti · Vantia Seguros',
     years: '2026',
-    image: '/project-vanti.webp',
+    image: '/project-vanti-logo.webp',
     href: null,
     repo: null,
     confidential: true,
-    accent: '#25d366',
+    accent: '#2aa3a8',
     tech: ['WhatsApp Business', 'IA conversacional', 'CRM', 'TypeScript', 'Google Calendar', 'Instagram · Messenger']
-  },
-  {
-    id: 'colvag',
-    name: 'Colvag Security',
-    years: '2026',
-    image: '/project-colvag.webp',
-    href: 'https://colvagsecurity.com',
-    repo: null,
-    confidential: false,
-    accent: '#ef4444',
-    tech: ['Next.js 16', 'TypeScript', 'Tailwind 4', 'WebGL', 'Canvas', 'Vercel']
-  },
-  {
-    id: 'casaYambu',
-    name: 'Casa Yambú',
-    years: '2026',
-    image: '/project-casa-yambu.webp',
-    href: 'https://casa-yambu.vercel.app',
-    repo: null,
-    confidential: false,
-    accent: '#e8a13a',
-    tech: ['Vite', 'React 19', 'TypeScript', 'Tailwind 4', 'Motion', 'Vercel']
-  },
-  {
-    id: 'majo',
-    name: 'Latino Business Accelerator',
-    years: '2026',
-    image: '/project-majo.webp',
-    href: 'https://majosatizabal.com',
-    repo: null,
-    confidential: false,
-    accent: '#d4a853',
-    tech: ['HTML y CSS propios', 'JavaScript', 'Skool', 'CRM', 'Webhooks', 'Automatizaciones']
-  },
-  {
-    id: 'moduleFlow',
-    name: 'Module Flow Engine',
-    years: '2026',
-    image: '/project-module-flow.webp',
-    href: 'https://surveybuilder-tether.web.app',
-    repo: null,
-    confidential: false,
-    accent: '#e3b23c',
-    tech: ['React', 'TypeScript', 'Vite', 'Supabase', 'PostgreSQL', 'Handlebars', 'Firebase Hosting']
   },
   {
     id: 'tetherStudio',
@@ -131,7 +87,19 @@ export const PROJECTS = [
     confidential: true,
     accent: '#22d3ee',
     tech: ['TanStack Start', 'React 19', 'Tailwind 4', 'Supabase', 'RLS', 'Edge Functions', 'IA generativa']
+  },
+  {
+    id: 'majo',
+    name: 'Latino Business Accelerator',
+    years: '2026',
+    image: '/project-majo.webp',
+    href: 'https://majosatizabal.com',
+    repo: null,
+    confidential: false,
+    accent: '#d4a853',
+    tech: ['HTML y CSS propios', 'JavaScript', 'Skool', 'CRM', 'Webhooks', 'Automatizaciones']
   }
+
 ];
 
 /* `wordmark: true` = el logo YA dice el nombre, así que va solo y más grande.
@@ -142,7 +110,7 @@ export const ORGS = [
   { name: 'Tether Education', logo: '/logos/tethered.svg' },
   { name: 'Nebula Medical', logo: '/logos/nebula.webp' },
   { name: 'Crowdi', logo: '/logos/crowdi-mark.webp' },
-  { name: 'Zakumi Estudio', logo: '/logos/zakumi.webp' }
+  { name: 'Zakumi Estudio', logo: '/logos/zak.webp' }
 ];
 
 export const STACK = [
@@ -197,7 +165,7 @@ export const content = {
       titleAccent: 'hacen crecer negocios.',
       titleB: '',
       roles: ['Fundador · Zakumi Estudio', 'AI / LLM Engineer', 'Full Stack Engineer'],
-      lede: 'Cuatro años largos construyendo producto de punta a punta. Hoy dirijo Zakumi Estudio, mi agencia de software: agentes de IA por WhatsApp, sitios web y CRM para negocios en Colombia y Estados Unidos. Antes construí plataformas de IA para salud y educación con Nebula, ConsiliumBots y la Pontificia Universidad Javeriana.',
+      lede: 'Cuatro años largos construyendo producto de punta a punta. Hoy dirijo Zakumi Estudio, mi estudio de software: agentes de IA por WhatsApp, sitios web y CRM para negocios en Colombia y Estados Unidos. Antes construí plataformas de IA para salud y educación con Nebula, ConsiliumBots y la Pontificia Universidad Javeriana.',
       ctaWork: 'Ver el trabajo',
       ctaTalk: 'Hablemos',
       available: 'Abierto a roles senior · remoto',
@@ -259,7 +227,7 @@ export const content = {
         },
         {
           title: 'Criterio de producto y liderazgo',
-          body: 'Hoy dirijo Zakumi Estudio, mi agencia de software. Specs, ADRs e issues listos para que otro los tome. He llevado pivotes completos de producto junto a fundadores e investigadores, y he sido el puente entre el equipo técnico y quien firma el cheque.',
+          body: 'Hoy dirijo Zakumi Estudio, mi estudio de software. Specs, ADRs e issues listos para que otro los tome. He llevado pivotes completos de producto junto a fundadores e investigadores, y he sido el puente entre el equipo técnico y quien firma el cheque.',
           tags: ['PRDs', 'ADRs', 'Discovery', 'Mentoría', 'Trato con cliente']
         }
       ]
@@ -267,7 +235,7 @@ export const content = {
 
     work: {
       eyebrow: 'Trabajo seleccionado',
-      title: 'Diez que valen la pena contar.',
+      title: 'Siete que valen la pena contar.',
       subtitle: 'Algunas son código propietario: cuento lo que puedo contar.',
       viewCase: 'Ver el caso',
       visit: 'Visitar sitio',
@@ -291,19 +259,6 @@ export const content = {
           'Interoperabilidad FHIR y HL7 para escribir en sistemas de historia clínica existentes.',
           'Pasarela de pagos por gRPC y trabajos en background con Trigger.dev sobre Azure.',
           'Objetivo de producto: hasta 70% menos tiempo escribiendo notas y menos desgaste para el médico.'
-        ]
-      },
-      moduleFlow: {
-        role: 'Full Stack Engineer — ConsiliumBots · Tether Education',
-        tagline: 'Constructor visual de encuestas y flujos',
-        summary:
-          'Un editor drag-and-drop donde un investigador arma instrumentos complejos sin escribir una línea de código, los publica y reparte links personalizados.',
-        highlights: [
-          'Motor de flujo con routers condicionales, repeticiones y piping de variables con Handlebars.',
-          'Instrumento de 42 módulos condicionales en producción para una investigación de Yale desarrollada junto a la Pontificia Universidad Javeriana.',
-          'Un link corto y personalizado por familia generado desde CSV, con el contexto embebido en el share en vez de viajar en la URL.',
-          'Mapas interactivos, matrices de sliders con etiquetas y validación end-to-end de 30 pasos en producción.',
-          'Despliegue continuo a Firebase Hosting con previews efímeras por pull request.'
         ]
       },
       luci: {
@@ -333,15 +288,15 @@ export const content = {
       },
       zakumi: {
         role: 'Fundador · Ingeniero principal',
-        tagline: 'Agencia de software AI-first',
+        tagline: 'Estudio de software: tu agente de IA por WhatsApp',
         summary:
-          'Mi propia empresa: agentes de IA que venden y atienden por WhatsApp, sitios web y el panel donde se prospecta, se cobra y se opera todo.',
+          'Mi propia empresa, un estudio de software. Le hacemos a cada negocio su agente de IA, que atiende y vende por WhatsApp a toda hora, además de sitios web y CRM. La cara visible es Zak, nuestro propio agente: contesta, explica y agenda la asesoría.',
         highlights: [
-          'Agente de WhatsApp con Claude, desplegado y atendiendo negocios reales.',
+          'Zak, nuestro agente con Claude, atiende el WhatsApp de ventas de Zakumi y también llama por voz con ElevenLabs.',
           'Centro de control con mapa de prospección sobre Google Places y CRM con pipeline y notas automáticas por trigger de base de datos.',
           'Consola de bots: editor de prompts con diff lado a lado y rollback, chat de pruebas, semáforo de salud y apagado de emergencia.',
           'Ficha 360 del cliente con ingreso recurrente, productos contratados y motor de upsell.',
-          'Negocio registrado en la Cámara de Comercio de Bogotá. Diseño, marca y landing con GSAP también míos.'
+          'Página nueva en zakumistudio.com (diciembre de 2026) e imagen de marca con Zak. Diseño, marca y desarrollo también míos.'
         ]
       },
       vanti: {
@@ -370,30 +325,6 @@ export const content = {
           'SEO técnico, sitemap y medición de anuncios solo con consentimiento de cookies.'
         ]
       },
-      colvag: {
-        role: 'Diseño y desarrollo',
-        tagline: 'Sitio para una empresa de seguridad electrónica',
-        summary:
-          'Landing en blanco y negro para una empresa que instala cámaras, grabadores y redes en conjuntos, parqueaderos y bodegas en Bogotá. El único color es el punto rojo de REC.',
-        highlights: [
-          'Una cámara en WebGL que mira al cursor, cierra el diafragma y viaja con el scroll por toda la página.',
-          'Muro de 12 cámaras dibujadas en canvas y recorrido de seis servicios con piezas propias: rack, red PoE y celular con las señales.',
-          'Formulario que arma el mensaje y abre WhatsApp, sin guardar datos.',
-          'Dominio, DNS y despliegue: entregado funcionando en colvagsecurity.com.'
-        ]
-      },
-      casaYambu: {
-        role: 'Diseño y desarrollo',
-        tagline: 'Sitio para una casa de talleres y eventos',
-        summary:
-          'Casa Yambú es una casa de talleres, salones y eventos en Bogotá. Le construí el sitio completo: talleres, salones en alquiler, nutrición, agenda y precios.',
-        highlights: [
-          'Sistema visual propio, con ilustración y movimiento, hecho a la medida de la casa y no sobre una plantilla.',
-          'Contenido en un solo archivo de datos para que cambiar una fecha o un precio no implique tocar componentes.',
-          'Contacto que abre WhatsApp con el mensaje ya armado.',
-          'React 19, TypeScript y Tailwind 4, desplegado en Vercel.'
-        ]
-      },
       majo: {
         role: 'Desarrollo web y automatización',
         tagline: 'Landing, comunidad y automatizaciones para una aceleradora de empresarios',
@@ -415,11 +346,11 @@ export const content = {
       items: [
         {
           period: '2026 — hoy',
-          logo: '/logos/zakumi.webp',
+          logo: '/logos/zak.webp',
           org: 'Zakumi Estudio',
           note: 'empresa propia',
           role: 'Fundador · Ingeniero principal',
-          body: 'Mi agencia de software. Agentes de IA por WhatsApp, sitios web y CRM para negocios: una corredora de seguros, una aceleradora de empresarios, una empresa de seguridad electrónica y una casa de talleres. Y un producto propio, Detallazo.',
+          body: 'Mi estudio de software. Le hacemos a cada negocio su agente de IA por WhatsApp, además de sitios web y CRM: una corredora de seguros, una aceleradora de empresarios y una empresa de seguridad electrónica. Nuestro propio agente, Zak, atiende las ventas. Y un producto propio, Detallazo.',
           tags: ['Next.js', 'Claude', 'Supabase', 'WhatsApp']
         },
         {
@@ -555,7 +486,7 @@ export const content = {
       titleAccent: 'help businesses grow.',
       titleB: '',
       roles: ['Founder · Zakumi Estudio', 'AI / LLM Engineer', 'Full Stack Engineer'],
-      lede: 'Four-plus years building product end to end. Today I run Zakumi Estudio, my software agency: WhatsApp AI agents, websites and CRM for businesses in Colombia and the United States. Before that I built AI platforms for health and education with Nebula, ConsiliumBots and Pontificia Universidad Javeriana.',
+      lede: 'Four-plus years building product end to end. Today I run Zakumi Estudio, my software studio: WhatsApp AI agents, websites and CRM for businesses in Colombia and the United States. Before that I built AI platforms for health and education with Nebula, ConsiliumBots and Pontificia Universidad Javeriana.',
       ctaWork: 'See the work',
       ctaTalk: "Let's talk",
       available: 'Open to senior roles · remote',
@@ -617,7 +548,7 @@ export const content = {
         },
         {
           title: 'Product judgment and leadership',
-          body: 'Today I run Zakumi Estudio, my software agency. Specs, ADRs and issues ready for someone else to pick up. I have led full product pivots alongside founders and researchers, and been the bridge between the engineering team and whoever signs the cheque.',
+          body: 'Today I run Zakumi Estudio, my software studio. Specs, ADRs and issues ready for someone else to pick up. I have led full product pivots alongside founders and researchers, and been the bridge between the engineering team and whoever signs the cheque.',
           tags: ['PRDs', 'ADRs', 'Discovery', 'Mentoring', 'Client-facing']
         }
       ]
@@ -625,7 +556,7 @@ export const content = {
 
     work: {
       eyebrow: 'Selected work',
-      title: 'Ten worth talking about.',
+      title: 'Seven worth talking about.',
       subtitle: 'Some are proprietary — I tell what I can tell.',
       viewCase: 'Read the case',
       visit: 'Visit site',
@@ -649,19 +580,6 @@ export const content = {
           'FHIR and HL7 interoperability to write into existing EHR systems.',
           'gRPC payment gateway and background jobs with Trigger.dev on Azure.',
           'Product goal: up to 70% less time spent writing notes, and less physician burnout.'
-        ]
-      },
-      moduleFlow: {
-        role: 'Full Stack Engineer — ConsiliumBots · Tether Education',
-        tagline: 'Visual survey and flow builder',
-        summary:
-          'A drag-and-drop editor where a researcher assembles complex instruments without writing a line of code, publishes them and hands out personalised links.',
-        highlights: [
-          'Flow engine with conditional routers, repetition and Handlebars variable piping.',
-          'A 42-module conditional instrument in production for a Yale research study run together with Pontificia Universidad Javeriana.',
-          'One short personalised link per family generated from CSV, with context embedded in the share instead of travelling in the URL.',
-          'Interactive maps, labelled slider matrices, and a 30-step end-to-end validation run in production.',
-          'Continuous deploy to Firebase Hosting with ephemeral per-PR previews.'
         ]
       },
       luci: {
@@ -691,15 +609,15 @@ export const content = {
       },
       zakumi: {
         role: 'Founder · Principal engineer',
-        tagline: 'AI-first software agency',
+        tagline: 'Software studio: your own AI agent on WhatsApp',
         summary:
-          'My own company: AI agents that sell and support over WhatsApp, websites, and the admin panel where prospecting, billing and operations happen.',
+          'My own company, a software studio. We build each business its own AI agent that serves and sells over WhatsApp around the clock, plus websites and CRM. Its public face is Zak, our own agent: it answers, explains and books the consultation.',
         highlights: [
-          'WhatsApp agent powered by Claude, deployed and handling real businesses.',
+          'Zak, our Claude-powered agent, runs Zakumi’s sales WhatsApp and also places voice calls with ElevenLabs.',
           'Control centre with a Google Places prospecting map and a CRM whose pipeline writes automatic notes via database triggers.',
           'Bot console: prompt editor with side-by-side diff and rollback, test chat, health indicator and emergency shutdown.',
           'Customer 360 view with recurring revenue, contracted products and an upsell engine.',
-          'Registered business in Bogotá. Brand, design and GSAP landing are mine too.'
+          'New site at zakumistudio.com (December 2026) and a brand built around Zak. Design, brand and code are mine too.'
         ]
       },
       vanti: {
@@ -728,30 +646,6 @@ export const content = {
           'Technical SEO, sitemap, and ad measurement only after cookie consent.'
         ]
       },
-      colvag: {
-        role: 'Design and development',
-        tagline: 'Website for an electronic security company',
-        summary:
-          'A black-and-white landing page for a company that installs cameras, recorders and networks in residential complexes, car parks and warehouses in Bogotá. The only colour is the red REC dot.',
-        highlights: [
-          'A WebGL camera that looks at the cursor, closes its iris and travels with the scroll across the page.',
-          'A wall of 12 cameras drawn on canvas and a six-service walkthrough with custom pieces: rack, PoE network and a phone with the feeds.',
-          'A form that builds the message and opens WhatsApp, storing no data.',
-          'Domain, DNS and deploy: delivered running at colvagsecurity.com.'
-        ]
-      },
-      casaYambu: {
-        role: 'Design and development',
-        tagline: 'Website for a workshop and events house',
-        summary:
-          'Casa Yambú is a house for workshops, room rentals and events in Bogotá. I built the whole site: workshops, rooms, nutrition, schedule and pricing.',
-        highlights: [
-          'Its own visual system, with illustration and motion, made for the house rather than on a template.',
-          'Content in a single data file, so changing a date or a price never means touching components.',
-          'Contact that opens WhatsApp with the message already written.',
-          'React 19, TypeScript and Tailwind 4, deployed on Vercel.'
-        ]
-      },
       majo: {
         role: 'Web development and automation',
         tagline: 'Landing page, community and automations for a founders’ accelerator',
@@ -773,11 +667,11 @@ export const content = {
       items: [
         {
           period: '2026 — now',
-          logo: '/logos/zakumi.webp',
+          logo: '/logos/zak.webp',
           org: 'Zakumi Estudio',
           note: 'my own company',
           role: 'Founder · Principal engineer',
-          body: 'My software agency. WhatsApp AI agents, websites and CRM for businesses: an insurance broker, a founders’ accelerator, an electronic security company and a workshop house. Plus a product of my own, Detallazo.',
+          body: 'My software studio. We build each business its own WhatsApp AI agent, plus websites and CRM: an insurance broker, a founders’ accelerator and an electronic security company. Our own agent, Zak, runs sales. Plus a product of my own, Detallazo.',
           tags: ['Next.js', 'Claude', 'Supabase', 'WhatsApp']
         },
         {
