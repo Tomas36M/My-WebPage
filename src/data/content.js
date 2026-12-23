@@ -184,10 +184,9 @@ export const content = {
       eyebrow: 'Perfil',
       title: 'Mi trabajo es que algo exista.',
       reveal:
-        'Un agente que llama por teléfono y actualiza una base de datos. Un agente que atiende por WhatsApp a los clientes de una aseguradora y les agenda la cita. Un sistema que convierte una consulta médica en una nota clínica. Un constructor de encuestas detrás de una investigación de Yale con la Javeriana. Escribo el código y además decido qué hay que construir: elijo la tecnología después de entender el problema, nunca antes.',
+        'Más de cuatro años llevando software e IA a producción en seguros, salud, educación y fintech. Vantia Seguros, Nebula Medical, Tether Education, la Javeriana, Crowdi: negocios distintos, el mismo encargo. Entro, entiendo el problema y lo dejo funcionando.',
       body: [
         'Soy ingeniero full stack en TypeScript y Python, especializado en llevar modelos de lenguaje a producción de verdad: con límites de gasto, trazas, versionado de prompts, permisos por fila y un plan para cuando el proveedor se cae.',
-        'He trabajado en salud digital (FHIR/HL7, transcripción clínica), en investigación educativa con universidades e instituciones públicas, en fintech y directo con negocios: seguros, mentoría y seguridad electrónica. En todos los casos me tocó lo mismo: entender el negocio, decidir la arquitectura, escribirla y sostenerla.',
         'Escribo, documento y dejo el trabajo listo para que otro lo tome. Español nativo, inglés C1.'
       ],
       nowLabel: 'Ahora mismo',
@@ -504,10 +503,9 @@ export const content = {
       eyebrow: 'About',
       title: 'My job is to make things exist.',
       reveal:
-        'An agent that calls people on the phone and updates a database. An agent that serves an insurance broker’s customers over WhatsApp and books their appointment. A system that turns a doctor visit into a clinical note. A survey engine behind a Yale research study with Universidad Javeriana. I write the code, and I also decide what needs building: I pick the technology after I understand the problem, never before.',
+        'More than four years taking software and AI to production in insurance, healthcare, education and fintech. Vantia Seguros, Nebula Medical, Tether Education, Universidad Javeriana, Crowdi: different businesses, same job. I get in, understand the problem and leave it running.',
       body: [
         'I am a full stack engineer in TypeScript and Python, specialised in taking language models to real production: with spend caps, traces, prompt versioning, row-level permissions and a plan for when the provider goes down.',
-        'I have worked in digital health (FHIR/HL7, clinical transcription), in education research with universities and public institutions, in fintech, and directly with businesses in insurance, mentoring and electronic security. Every time the job was the same: understand the business, decide the architecture, write it, keep it alive.',
         'I write things down, document them and leave the work ready for someone else to pick up. Native Spanish, C1 English.'
       ],
       nowLabel: 'Right now',
