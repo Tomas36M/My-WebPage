@@ -23,26 +23,15 @@ export const PROFILE = {
 /* Orden = orden en el grid. Los cuatro primeros son los fuertes y van en tarjeta grande (2 + 2); los otros tres, medianos (3 en una fila). */
 export const PROJECTS = [
   {
-    id: 'zakumi',
-    name: 'Zakumi Estudio',
-    years: '2026 →',
-    image: '/project-zakumi-2026.webp',
-    href: 'https://zakumistudio.com',
+    id: 'vanti',
+    name: 'Vanti · Vantia Seguros',
+    years: '2026',
+    image: '/project-vanti-logo.webp',
+    href: null,
     repo: null,
-    confidential: false,
-    accent: '#db5227',
-    tech: ['Next.js 16', 'TypeScript', 'Supabase', 'Claude', 'ElevenLabs', 'Google Places', 'GSAP', 'Vercel']
-  },
-  {
-    id: 'detallazo',
-    name: 'Detallazo',
-    years: '2026 →',
-    image: '/project-detallazo.webp',
-    href: 'https://detallazo.zakumistudio.com',
-    repo: null,
-    confidential: false,
-    accent: '#b5432e',
-    tech: ['Next.js 16', 'React 19', 'Tailwind 4', 'Supabase', 'Claude', 'Wompi', 'ElevenLabs', 'Resend']
+    confidential: true,
+    accent: '#2aa3a8',
+    tech: ['WhatsApp Business', 'IA conversacional', 'CRM', 'TypeScript', 'Google Calendar', 'Instagram · Messenger']
   },
   {
     id: 'nebula',
@@ -67,15 +56,26 @@ export const PROJECTS = [
     tech: ['React', 'Vite', 'Supabase', 'ElevenLabs', 'Twilio', 'Edge Functions', 'Deno', 'PostgreSQL']
   },
   {
-    id: 'vanti',
-    name: 'Vanti · Vantia Seguros',
-    years: '2026',
-    image: '/project-vanti-logo.webp',
-    href: null,
+    id: 'detallazo',
+    name: 'Detallazo',
+    years: '2026 →',
+    image: '/project-detallazo.webp',
+    href: 'https://detallazo.zakumistudio.com',
     repo: null,
-    confidential: true,
-    accent: '#2aa3a8',
-    tech: ['WhatsApp Business', 'IA conversacional', 'CRM', 'TypeScript', 'Google Calendar', 'Instagram · Messenger']
+    confidential: false,
+    accent: '#b5432e',
+    tech: ['Next.js 16', 'React 19', 'Tailwind 4', 'Supabase', 'Claude', 'Wompi', 'ElevenLabs', 'Resend']
+  },
+  {
+    id: 'majo',
+    name: 'Latino Business Accelerator',
+    years: '2026',
+    image: '/project-majo.webp',
+    href: 'https://majosatizabal.com',
+    repo: null,
+    confidential: false,
+    accent: '#d4a853',
+    tech: ['HTML y CSS propios', 'JavaScript', 'Skool', 'CRM', 'Webhooks', 'Automatizaciones']
   },
   {
     id: 'tetherStudio',
@@ -89,17 +89,16 @@ export const PROJECTS = [
     tech: ['TanStack Start', 'React 19', 'Tailwind 4', 'Supabase', 'RLS', 'Edge Functions', 'IA generativa']
   },
   {
-    id: 'majo',
-    name: 'Latino Business Accelerator',
-    years: '2026',
-    image: '/project-majo.webp',
-    href: 'https://majosatizabal.com',
+    id: 'zakumi',
+    name: 'Zakumi · Zak',
+    years: '2026 →',
+    image: '/project-zakumi-2026.webp',
+    href: 'https://zakumistudio.com',
     repo: null,
     confidential: false,
-    accent: '#d4a853',
-    tech: ['HTML y CSS propios', 'JavaScript', 'Skool', 'CRM', 'Webhooks', 'Automatizaciones']
+    accent: '#db5227',
+    tech: ['Python', 'Flask', 'PostgreSQL', 'Claude', 'Next.js 16', 'Supabase', 'ElevenLabs', 'Google Places']
   }
-
 ];
 
 /* `wordmark: true` = el logo YA dice el nombre, así que va solo y más grande.
@@ -109,8 +108,7 @@ export const ORGS = [
   { name: 'ConsiliumBots', logo: '/logos/consiliumbots.svg', wordmark: true },
   { name: 'Tether Education', logo: '/logos/tethered.svg' },
   { name: 'Nebula Medical', logo: '/logos/nebula.webp' },
-  { name: 'Crowdi', logo: '/logos/crowdi-mark.webp' },
-  { name: 'Zakumi Estudio', logo: '/logos/zak.webp' }
+  { name: 'Crowdi', logo: '/logos/crowdi-mark.webp' }
 ];
 
 export const STACK = [
@@ -148,7 +146,7 @@ export const content = {
     meta: {
       title: 'Tomás Munévar — Forward Deployed & AI Engineer',
       description:
-        'Fundador de Zakumi Estudio. Cuatro años largos construyendo producto con IA: agentes de WhatsApp y de voz, CRM, sitios web, plataformas para salud y educación, y la infraestructura que los sostiene. Desde Bogotá.'
+        'Trabajo directo con el cliente, del problema a producción. Cuatro años largos construyendo producto con IA: agentes de WhatsApp y de voz, CRM, sitios web, plataformas para salud y educación, y la infraestructura que los sostiene. Desde Bogotá.'
     },
 
     nav: {
@@ -161,12 +159,12 @@ export const content = {
     },
 
     hero: {
-      eyebrow: 'Fundador · IA · Producto',
+      eyebrow: 'Clientes · IA · Producto',
       titleA: 'Construyo la IA y el software que ',
       titleAccent: 'hacen crecer negocios.',
       titleB: '',
-      roles: ['Forward Deployed Engineer', 'AI / LLM Engineer', 'Fundador · Zakumi Estudio'],
-      lede: 'Trabajo directo con el cliente: entiendo el problema, construyo la solución con IA y la dejo funcionando en producción. Hoy dirijo Zakumi Estudio, mi estudio de software: agentes de IA por WhatsApp, sitios web y CRM para negocios en Colombia y Estados Unidos. Antes construí plataformas de IA para salud y educación con Nebula, ConsiliumBots y la Pontificia Universidad Javeriana.',
+      roles: ['Forward Deployed Engineer', 'AI / LLM Engineer', 'Full Stack Engineer'],
+      lede: 'Trabajo directo con el cliente: entiendo el problema, construyo la solución con IA y la dejo funcionando en producción. Hoy lo hago como independiente: un agente de IA por WhatsApp para una corredora de seguros, y sitios web y automatizaciones para otros negocios. Antes construí plataformas de IA para salud y educación con Nebula, ConsiliumBots y la Pontificia Universidad Javeriana.',
       ctaWork: 'Ver el trabajo',
       ctaTalk: 'Hablemos',
       available: 'Abierto a roles FDE e IA · remoto',
@@ -189,20 +187,20 @@ export const content = {
         'Un agente que atiende por WhatsApp a los clientes de una aseguradora y les agenda la cita. Un agente que llama por teléfono y actualiza una base de datos. Un sistema que convierte una consulta médica en una nota clínica. Un constructor de encuestas detrás de una investigación de Yale con la Javeriana. Escribo el código y además decido qué hay que construir: elijo la tecnología después de entender el problema, nunca antes.',
       body: [
         'Soy ingeniero full stack en TypeScript y Python, especializado en llevar modelos de lenguaje a producción de verdad: con límites de gasto, trazas, versionado de prompts, permisos por fila y un plan para cuando el proveedor se cae.',
-        'He trabajado en salud digital (FHIR/HL7, transcripción clínica), en investigación educativa con universidades e instituciones públicas, en fintech y en mi propia empresa, Zakumi Estudio. En todos los casos me tocó lo mismo: entender el negocio, decidir la arquitectura, escribirla y sostenerla.',
+        'He trabajado en salud digital (FHIR/HL7, transcripción clínica), en investigación educativa con universidades e instituciones públicas, en fintech y directo con negocios: seguros, mentoría y seguridad electrónica. En todos los casos me tocó lo mismo: entender el negocio, decidir la arquitectura, escribirla y sostenerla.',
         'Escribo, documento y dejo el trabajo listo para que otro lo tome. Español nativo, inglés C1.'
       ],
       nowLabel: 'Ahora mismo',
       now: [
         'Un agente de IA que atiende por WhatsApp a los clientes de una aseguradora, incluidos los reportes de siniestro.',
         'Detallazo, un producto propio: regalos web con cartas escritas por IA y pago en línea.',
-        'Sitios y automatizaciones de venta para los clientes de Zakumi Estudio.'
+        'Sitios web y automatizaciones de venta para negocios.'
       ],
       factsLabel: 'Datos',
       facts: [
         ['Base', 'Bogotá, Colombia · remoto'],
         ['Idiomas', 'Español nativo · Inglés C1'],
-        ['Hoy', 'Fundador de Zakumi Estudio'],
+        ['Hoy', 'Independiente, busco equipo'],
         ['Disponible', 'Forward Deployed / ingeniería de IA']
       ]
     },
@@ -228,7 +226,7 @@ export const content = {
         },
         {
           title: 'Criterio de producto y liderazgo',
-          body: 'Hoy dirijo Zakumi Estudio, mi estudio de software. Specs, ADRs e issues listos para que otro los tome. He llevado pivotes completos de producto junto a fundadores e investigadores, y he sido el puente entre el equipo técnico y quien firma el cheque.',
+          body: 'Trato directo con el cliente, de la primera reunión al soporte. Specs, ADRs e issues listos para que otro los tome. He llevado pivotes completos de producto junto a fundadores e investigadores, y he sido el puente entre el equipo técnico y quien firma el cheque.',
           tags: ['PRDs', 'ADRs', 'Discovery', 'Mentoría', 'Trato con cliente']
         }
       ]
@@ -288,16 +286,15 @@ export const content = {
         ]
       },
       zakumi: {
-        role: 'Fundador · Ingeniero principal',
-        tagline: 'Estudio de software: tu agente de IA por WhatsApp',
+        role: 'Proyecto propio',
+        tagline: 'Zak, un agente de IA por WhatsApp',
         summary:
-          'Mi propia empresa, un estudio de software. Le hacemos a cada negocio su agente de IA, que atiende y vende por WhatsApp a toda hora, además de sitios web y CRM. La cara visible es Zak, nuestro propio agente: contesta, explica y agenda la asesoría.',
+          'Un proyecto propio donde construyo y pruebo mi agente de punta a punta. Zak contesta por WhatsApp, explica los servicios y agenda la asesoría.',
         highlights: [
-          'Zak, nuestro agente en Python con Claude, atiende el WhatsApp de ventas de Zakumi y también llama por voz con ElevenLabs.',
-          'Centro de control con mapa de prospección sobre Google Places y CRM con pipeline y notas automáticas por trigger de base de datos.',
-          'Consola de bots: editor de prompts con diff lado a lado y rollback, chat de pruebas, semáforo de salud y apagado de emergencia.',
-          'Ficha 360 del cliente con ingreso recurrente, productos contratados y motor de upsell.',
-          'Página nueva en zakumistudio.com (diciembre de 2026) e imagen de marca con Zak. Diseño, marca y desarrollo también míos.'
+          'Agente en Python (Flask, PostgreSQL, Claude) con paso a humano y más de 250 pruebas automáticas.',
+          'Consola del bot: editor de prompts con diff lado a lado y rollback, chat de pruebas, semáforo de salud y apagado de emergencia.',
+          'Caché del prompt para controlar el costo y llamadas de voz con ElevenLabs.',
+          'CRM con mapa de prospección sobre Google Places y notas automáticas por trigger de base de datos.'
         ]
       },
       vanti: {
@@ -306,15 +303,15 @@ export const content = {
         summary:
           'Vanti atiende a los clientes de Vantia Seguros por WhatsApp: cotiza, guía el reporte de siniestros y agenda la cita con un asesor. En Instagram, Facebook y la web informa y capta el contacto.',
         highlights: [
-          'En producción sobre la IA conversacional del CRM de la corredora: pide los datos en un solo mensaje y los deja guardados en la ficha del contacto.',
-          'Reporte de siniestros por 13 ramos con un flujo de cinco pasos.',
-          'Agenda citas por Google Meet respetando el calendario del asesor.',
-          'Pausa por humano: si un asesor contesta desde su celular, el bot se aparta 12 horas. El CRM no lo detecta con WhatsApp en coexistencia, así que lo resolví con código propio dentro de sus flujos de automatización.',
-          'Aviso de lead nuevo al equipo por correo y por WhatsApp, solo cuando el contacto ya dejó sus datos.'
+          'El problema: cotizaciones, siniestros y citas llegaban por chat y un asesor tenía que atender cada una a mano.',
+          'Dónde entró la IA: pide los datos en un solo mensaje, los guarda en el CRM y avisa al asesor cuando el contacto está completo.',
+          'Siniestros en 13 ramos: convertí el protocolo de la corredora en un flujo de cinco pasos. También agenda en Google Meet según el calendario del asesor.',
+          'La persona manda: si un asesor responde desde su celular, el agente se aparta 12 horas. El CRM no lo detectaba y lo resolví con código propio.',
+          'Mejorado en producción con los reportes del cliente: contactos duplicados, datos que faltaban y un comportamiento distinto en cada canal.'
         ]
       },
       detallazo: {
-        role: 'Fundador · diseño y desarrollo',
+        role: 'Producto propio · diseño y desarrollo',
         tagline: 'Regalos web: una carta con fotos que se abre en el celular',
         summary:
           'Un producto propio. La persona cuenta para quién es y qué quiere decir, sube sus fotos, Claude escribe la carta, ve una vista previa gratis y paga en línea. Recibe un enlace y un código QR para mandarlo por WhatsApp.',
@@ -347,12 +344,11 @@ export const content = {
       items: [
         {
           period: '2026 — hoy',
-          logo: '/logos/zak.webp',
-          org: 'Zakumi Estudio',
-          note: 'empresa propia',
-          role: 'Fundador · Ingeniero principal',
-          body: 'Mi estudio de software. Le hacemos a cada negocio su agente de IA por WhatsApp, además de sitios web y CRM: una corredora de seguros, una aceleradora de empresarios y una empresa de seguridad electrónica. Nuestro propio agente, Zak, atiende las ventas. Y un producto propio, Detallazo.',
-          tags: ['Next.js', 'Claude', 'Supabase', 'WhatsApp']
+          org: 'Independiente',
+          note: 'directo con cada cliente',
+          role: 'Forward Deployed Engineer',
+          body: 'Vantia Seguros: agente de IA por WhatsApp dentro del trabajo diario de los asesores. Latino Business Accelerator y Armoniza tu Riqueza: formularios, ventas y seguimiento conectados al CRM. Colvag Security: sitio web que lleva cada consulta a WhatsApp.',
+          tags: ['Agentes de IA', 'WhatsApp', 'CRM', 'Automatización']
         },
         {
           period: '2026',
@@ -457,7 +453,7 @@ export const content = {
     },
 
     footer: {
-      tagline: 'Fundador de Zakumi Estudio · Forward Deployed & AI Engineer · Bogotá, Colombia',
+      tagline: 'Forward Deployed & AI Engineer · Bogotá, Colombia',
       rights: 'Todos los derechos reservados.',
       built: 'Hecho con React, GSAP y React Bits.'
     }
@@ -469,7 +465,7 @@ export const content = {
     meta: {
       title: 'Tomás Munévar — Forward Deployed & AI Engineer',
       description:
-        'Founder of Zakumi Estudio. Four-plus years building AI products: WhatsApp and voice agents, CRM, websites, health and education platforms, and the infrastructure that keeps them up. Based in Bogotá.'
+        'I work directly with customers, from the problem to production. Four-plus years building AI products: WhatsApp and voice agents, CRM, websites, health and education platforms, and the infrastructure that keeps them up. Based in Bogotá.'
     },
 
     nav: {
@@ -482,12 +478,12 @@ export const content = {
     },
 
     hero: {
-      eyebrow: 'Founder · AI · Product',
+      eyebrow: 'Customers · AI · Product',
       titleA: 'I build the AI and software that ',
       titleAccent: 'help businesses grow.',
       titleB: '',
-      roles: ['Forward Deployed Engineer', 'AI / LLM Engineer', 'Founder · Zakumi Estudio'],
-      lede: 'I work directly with customers: I find the real problem, build the AI solution and keep it running in production. Today I run Zakumi Estudio, my software studio: WhatsApp AI agents, websites and CRM for businesses in Colombia and the United States. Before that I built AI platforms for health and education with Nebula, ConsiliumBots and Pontificia Universidad Javeriana.',
+      roles: ['Forward Deployed Engineer', 'AI / LLM Engineer', 'Full Stack Engineer'],
+      lede: 'I work directly with customers: I find the real problem, build the AI solution and keep it running in production. Today I do it independently: a WhatsApp AI agent for an insurance broker, plus websites and automations for other businesses. Before that I built AI platforms for health and education with Nebula, ConsiliumBots and Pontificia Universidad Javeriana.',
       ctaWork: 'See the work',
       ctaTalk: "Let's talk",
       available: 'Open to FDE & AI roles · remote',
@@ -510,20 +506,20 @@ export const content = {
         'An agent that serves an insurance broker’s customers over WhatsApp and books their appointment. An agent that calls people on the phone and updates a database. A system that turns a doctor visit into a clinical note. A survey engine behind a Yale research study with Universidad Javeriana. I write the code, and I also decide what needs building: I pick the technology after I understand the problem, never before.',
       body: [
         'I am a full stack engineer in TypeScript and Python, specialised in taking language models to real production: with spend caps, traces, prompt versioning, row-level permissions and a plan for when the provider goes down.',
-        'I have worked in digital health (FHIR/HL7, clinical transcription), in education research with universities and public institutions, in fintech, and in my own company, Zakumi Estudio. Every time the job was the same: understand the business, decide the architecture, write it, keep it alive.',
+        'I have worked in digital health (FHIR/HL7, clinical transcription), in education research with universities and public institutions, in fintech, and directly with businesses in insurance, mentoring and electronic security. Every time the job was the same: understand the business, decide the architecture, write it, keep it alive.',
         'I write things down, document them and leave the work ready for someone else to pick up. Native Spanish, C1 English.'
       ],
       nowLabel: 'Right now',
       now: [
         'An AI agent that serves an insurance broker’s customers over WhatsApp, claims included.',
         'Detallazo, a product of my own: web gifts with AI-written letters and online payment.',
-        'Websites and sales automations for Zakumi Estudio clients.'
+        'Websites and sales automations for businesses.'
       ],
       factsLabel: 'Facts',
       facts: [
         ['Based in', 'Bogotá, Colombia · remote'],
         ['Languages', 'Spanish native · English C1'],
-        ['Now', 'Founder of Zakumi Estudio'],
+        ['Now', 'Independent, looking for a team'],
         ['Available for', 'Forward Deployed / AI engineering']
       ]
     },
@@ -549,7 +545,7 @@ export const content = {
         },
         {
           title: 'Product judgment and leadership',
-          body: 'Today I run Zakumi Estudio, my software studio. Specs, ADRs and issues ready for someone else to pick up. I have led full product pivots alongside founders and researchers, and been the bridge between the engineering team and whoever signs the cheque.',
+          body: 'I deal directly with the client, from the first meeting to support. Specs, ADRs and issues ready for someone else to pick up. I have led full product pivots alongside founders and researchers, and been the bridge between the engineering team and whoever signs the cheque.',
           tags: ['PRDs', 'ADRs', 'Discovery', 'Mentoring', 'Client-facing']
         }
       ]
@@ -609,16 +605,15 @@ export const content = {
         ]
       },
       zakumi: {
-        role: 'Founder · Principal engineer',
-        tagline: 'Software studio: your own AI agent on WhatsApp',
+        role: 'Personal project',
+        tagline: 'Zak, an AI agent on WhatsApp',
         summary:
-          'My own company, a software studio. We build each business its own AI agent that serves and sells over WhatsApp around the clock, plus websites and CRM. Its public face is Zak, our own agent: it answers, explains and books the consultation.',
+          'A personal project where I build and test my own agent end to end. Zak answers over WhatsApp, explains the services and books the consultation.',
         highlights: [
-          'Zak, our Claude-powered agent in Python, runs Zakumi’s sales WhatsApp and also places voice calls with ElevenLabs.',
-          'Control centre with a Google Places prospecting map and a CRM whose pipeline writes automatic notes via database triggers.',
+          'Agent in Python (Flask, PostgreSQL, Claude) with human handoff and more than 250 automated tests.',
           'Bot console: prompt editor with side-by-side diff and rollback, test chat, health indicator and emergency shutdown.',
-          'Customer 360 view with recurring revenue, contracted products and an upsell engine.',
-          'New site at zakumistudio.com (December 2026) and a brand built around Zak. Design, brand and code are mine too.'
+          'Prompt caching to control cost, and voice calls with ElevenLabs.',
+          'CRM with a Google Places prospecting map and automatic notes via database triggers.'
         ]
       },
       vanti: {
@@ -627,15 +622,15 @@ export const content = {
         summary:
           'Vanti serves Vantia Seguros customers over WhatsApp: it quotes, walks them through claims and books the call with an advisor. On Instagram, Facebook and the website it informs and captures the contact.',
         highlights: [
-          'In production on the conversational AI of the broker’s CRM: it asks for the data in a single message and saves it to the contact record.',
-          'Claims reporting across 13 insurance lines with a five-step flow.',
-          'Books Google Meet appointments around the advisor’s calendar.',
-          'Human handoff: when an advisor replies from their phone, the bot steps aside for 12 hours. The CRM cannot detect that with WhatsApp coexistence, so I solved it with custom code inside its automation workflows.',
-          'New-lead alerts to the team by email and WhatsApp, only once the contact has left their details.'
+          'The problem: quotes, claims and appointments arrived by chat and an advisor had to handle each one by hand.',
+          'Where AI came in: it asks for the data in a single message, saves it to the CRM and alerts the advisor once the contact is complete.',
+          'Claims across 13 insurance lines: I turned the broker’s protocol into a five-step flow. It also books Google Meet calls around the advisor’s calendar.',
+          'People come first: when an advisor replies from their phone, the agent steps aside for 12 hours. The CRM could not detect that, so I solved it with custom code.',
+          'Improved in production from the client’s own reports: duplicate contacts, missing data and different behaviour per channel.'
         ]
       },
       detallazo: {
-        role: 'Founder · design and development',
+        role: 'Own product · design and development',
         tagline: 'Web gifts: a letter with photos that opens on a phone',
         summary:
           'A product of my own. You say who it is for and what you want to say, upload your photos, Claude writes the letter, you see a free preview and pay online. You get a link and a QR code to send over WhatsApp.',
@@ -668,12 +663,11 @@ export const content = {
       items: [
         {
           period: '2026 — now',
-          logo: '/logos/zak.webp',
-          org: 'Zakumi Estudio',
-          note: 'my own company',
-          role: 'Founder · Principal engineer',
-          body: 'My software studio. We build each business its own WhatsApp AI agent, plus websites and CRM: an insurance broker, a founders’ accelerator and an electronic security company. Our own agent, Zak, runs sales. Plus a product of my own, Detallazo.',
-          tags: ['Next.js', 'Claude', 'Supabase', 'WhatsApp']
+          org: 'Independent',
+          note: 'directly with each client',
+          role: 'Forward Deployed Engineer',
+          body: 'Vantia Seguros: a WhatsApp AI agent inside the advisors’ daily work. Latino Business Accelerator and Armoniza tu Riqueza: forms, sales and follow-up connected to the CRM. Colvag Security: website that turns each enquiry into a WhatsApp message.',
+          tags: ['AI agents', 'WhatsApp', 'CRM', 'Automation']
         },
         {
           period: '2026',
@@ -778,7 +772,7 @@ export const content = {
     },
 
     footer: {
-      tagline: 'Founder of Zakumi Estudio · Forward Deployed & AI Engineer · Bogotá, Colombia',
+      tagline: 'Forward Deployed & AI Engineer · Bogotá, Colombia',
       rights: 'All rights reserved.',
       built: 'Built with React, GSAP and React Bits.'
     }
