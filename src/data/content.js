@@ -114,6 +114,7 @@ export const ORGS = [
 ];
 
 export const STACK = [
+  { name: 'Python', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg' },
   { name: 'TypeScript', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg' },
   { name: 'React', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg' },
   { name: 'Next.js', src: 'https://cdn.simpleicons.org/nextdotjs/EDEEF2' },
@@ -145,7 +146,7 @@ export const STACK = [
 export const content = {
   es: {
     meta: {
-      title: 'Tomás Munévar — Full Stack & AI Engineer',
+      title: 'Tomás Munévar — Forward Deployed & AI Engineer',
       description:
         'Fundador de Zakumi Estudio. Cuatro años largos construyendo producto con IA: agentes de WhatsApp y de voz, CRM, sitios web, plataformas para salud y educación, y la infraestructura que los sostiene. Desde Bogotá.'
     },
@@ -164,11 +165,11 @@ export const content = {
       titleA: 'Construyo la IA y el software que ',
       titleAccent: 'hacen crecer negocios.',
       titleB: '',
-      roles: ['Fundador · Zakumi Estudio', 'AI / LLM Engineer', 'Full Stack Engineer'],
-      lede: 'Cuatro años largos construyendo producto de punta a punta. Hoy dirijo Zakumi Estudio, mi estudio de software: agentes de IA por WhatsApp, sitios web y CRM para negocios en Colombia y Estados Unidos. Antes construí plataformas de IA para salud y educación con Nebula, ConsiliumBots y la Pontificia Universidad Javeriana.',
+      roles: ['Forward Deployed Engineer', 'AI / LLM Engineer', 'Fundador · Zakumi Estudio'],
+      lede: 'Trabajo directo con el cliente: entiendo el problema, construyo la solución con IA y la dejo funcionando en producción. Hoy dirijo Zakumi Estudio, mi estudio de software: agentes de IA por WhatsApp, sitios web y CRM para negocios en Colombia y Estados Unidos. Antes construí plataformas de IA para salud y educación con Nebula, ConsiliumBots y la Pontificia Universidad Javeriana.',
       ctaWork: 'Ver el trabajo',
       ctaTalk: 'Hablemos',
-      available: 'Abierto a roles senior · remoto',
+      available: 'Abierto a roles FDE e IA · remoto',
       scroll: 'Baja'
     },
 
@@ -187,7 +188,7 @@ export const content = {
       reveal:
         'Un agente que atiende por WhatsApp a los clientes de una aseguradora y les agenda la cita. Un agente que llama por teléfono y actualiza una base de datos. Un sistema que convierte una consulta médica en una nota clínica. Un constructor de encuestas detrás de una investigación de Yale con la Javeriana. Escribo el código y además decido qué hay que construir: elijo la tecnología después de entender el problema, nunca antes.',
       body: [
-        'Soy ingeniero full stack especializado en TypeScript y en llevar modelos de lenguaje a producción de verdad: con límites de gasto, trazas, versionado de prompts, permisos por fila y un plan para cuando el proveedor se cae.',
+        'Soy ingeniero full stack en TypeScript y Python, especializado en llevar modelos de lenguaje a producción de verdad: con límites de gasto, trazas, versionado de prompts, permisos por fila y un plan para cuando el proveedor se cae.',
         'He trabajado en salud digital (FHIR/HL7, transcripción clínica), en investigación educativa con universidades e instituciones públicas, en fintech y en mi propia empresa, Zakumi Estudio. En todos los casos me tocó lo mismo: entender el negocio, decidir la arquitectura, escribirla y sostenerla.',
         'Escribo, documento y dejo el trabajo listo para que otro lo tome. Español nativo, inglés C1.'
       ],
@@ -202,7 +203,7 @@ export const content = {
         ['Base', 'Bogotá, Colombia · remoto'],
         ['Idiomas', 'Español nativo · Inglés C1'],
         ['Hoy', 'Fundador de Zakumi Estudio'],
-        ['Disponible', 'Roles senior full stack / IA']
+        ['Disponible', 'Forward Deployed / ingeniería de IA']
       ]
     },
 
@@ -292,7 +293,7 @@ export const content = {
         summary:
           'Mi propia empresa, un estudio de software. Le hacemos a cada negocio su agente de IA, que atiende y vende por WhatsApp a toda hora, además de sitios web y CRM. La cara visible es Zak, nuestro propio agente: contesta, explica y agenda la asesoría.',
         highlights: [
-          'Zak, nuestro agente con Claude, atiende el WhatsApp de ventas de Zakumi y también llama por voz con ElevenLabs.',
+          'Zak, nuestro agente en Python con Claude, atiende el WhatsApp de ventas de Zakumi y también llama por voz con ElevenLabs.',
           'Centro de control con mapa de prospección sobre Google Places y CRM con pipeline y notas automáticas por trigger de base de datos.',
           'Consola de bots: editor de prompts con diff lado a lado y rollback, chat de pruebas, semáforo de salud y apagado de emergencia.',
           'Ficha 360 del cliente con ingreso recurrente, productos contratados y motor de upsell.',
@@ -448,7 +449,7 @@ export const content = {
     contact: {
       eyebrow: 'Contacto',
       title: 'Estoy abierto a lo siguiente.',
-      body: 'Roles senior de full stack o ingeniería de IA, remotos o híbridos desde Bogotá. También tomo consultorías cortas cuando el problema es interesante. Escríbeme y respondo el mismo día.',
+      body: 'Roles de Forward Deployed Engineer o ingeniería de IA, remotos o híbridos desde Bogotá. También tomo consultorías cortas cuando el problema es interesante. Escríbeme y respondo el mismo día.',
       email: 'Escríbeme',
       cv: 'Descargar CV',
       linkedin: 'LinkedIn',
@@ -456,7 +457,7 @@ export const content = {
     },
 
     footer: {
-      tagline: 'Fundador de Zakumi Estudio · Full Stack & AI Engineer · Bogotá, Colombia',
+      tagline: 'Fundador de Zakumi Estudio · Forward Deployed & AI Engineer · Bogotá, Colombia',
       rights: 'Todos los derechos reservados.',
       built: 'Hecho con React, GSAP y React Bits.'
     }
@@ -466,7 +467,7 @@ export const content = {
 
   en: {
     meta: {
-      title: 'Tomás Munévar — Full Stack & AI Engineer',
+      title: 'Tomás Munévar — Forward Deployed & AI Engineer',
       description:
         'Founder of Zakumi Estudio. Four-plus years building AI products: WhatsApp and voice agents, CRM, websites, health and education platforms, and the infrastructure that keeps them up. Based in Bogotá.'
     },
@@ -485,11 +486,11 @@ export const content = {
       titleA: 'I build the AI and software that ',
       titleAccent: 'help businesses grow.',
       titleB: '',
-      roles: ['Founder · Zakumi Estudio', 'AI / LLM Engineer', 'Full Stack Engineer'],
-      lede: 'Four-plus years building product end to end. Today I run Zakumi Estudio, my software studio: WhatsApp AI agents, websites and CRM for businesses in Colombia and the United States. Before that I built AI platforms for health and education with Nebula, ConsiliumBots and Pontificia Universidad Javeriana.',
+      roles: ['Forward Deployed Engineer', 'AI / LLM Engineer', 'Founder · Zakumi Estudio'],
+      lede: 'I work directly with customers: I find the real problem, build the AI solution and keep it running in production. Today I run Zakumi Estudio, my software studio: WhatsApp AI agents, websites and CRM for businesses in Colombia and the United States. Before that I built AI platforms for health and education with Nebula, ConsiliumBots and Pontificia Universidad Javeriana.',
       ctaWork: 'See the work',
       ctaTalk: "Let's talk",
-      available: 'Open to senior roles · remote',
+      available: 'Open to FDE & AI roles · remote',
       scroll: 'Scroll'
     },
 
@@ -508,7 +509,7 @@ export const content = {
       reveal:
         'An agent that serves an insurance broker’s customers over WhatsApp and books their appointment. An agent that calls people on the phone and updates a database. A system that turns a doctor visit into a clinical note. A survey engine behind a Yale research study with Universidad Javeriana. I write the code, and I also decide what needs building: I pick the technology after I understand the problem, never before.',
       body: [
-        'I am a full stack engineer specialised in TypeScript and in taking language models to real production: with spend caps, traces, prompt versioning, row-level permissions and a plan for when the provider goes down.',
+        'I am a full stack engineer in TypeScript and Python, specialised in taking language models to real production: with spend caps, traces, prompt versioning, row-level permissions and a plan for when the provider goes down.',
         'I have worked in digital health (FHIR/HL7, clinical transcription), in education research with universities and public institutions, in fintech, and in my own company, Zakumi Estudio. Every time the job was the same: understand the business, decide the architecture, write it, keep it alive.',
         'I write things down, document them and leave the work ready for someone else to pick up. Native Spanish, C1 English.'
       ],
@@ -523,7 +524,7 @@ export const content = {
         ['Based in', 'Bogotá, Colombia · remote'],
         ['Languages', 'Spanish native · English C1'],
         ['Now', 'Founder of Zakumi Estudio'],
-        ['Available for', 'Senior full stack / AI roles']
+        ['Available for', 'Forward Deployed / AI engineering']
       ]
     },
 
@@ -613,7 +614,7 @@ export const content = {
         summary:
           'My own company, a software studio. We build each business its own AI agent that serves and sells over WhatsApp around the clock, plus websites and CRM. Its public face is Zak, our own agent: it answers, explains and books the consultation.',
         highlights: [
-          'Zak, our Claude-powered agent, runs Zakumi’s sales WhatsApp and also places voice calls with ElevenLabs.',
+          'Zak, our Claude-powered agent in Python, runs Zakumi’s sales WhatsApp and also places voice calls with ElevenLabs.',
           'Control centre with a Google Places prospecting map and a CRM whose pipeline writes automatic notes via database triggers.',
           'Bot console: prompt editor with side-by-side diff and rollback, test chat, health indicator and emergency shutdown.',
           'Customer 360 view with recurring revenue, contracted products and an upsell engine.',
@@ -769,7 +770,7 @@ export const content = {
     contact: {
       eyebrow: 'Contact',
       title: 'Here is what I am open to.',
-      body: 'Senior full stack or AI engineering roles, remote or hybrid from Bogotá. I also take short consulting engagements when the problem is interesting. Write to me and I answer the same day.',
+      body: 'Forward Deployed Engineer or AI engineering roles, remote or hybrid from Bogotá. I also take short consulting engagements when the problem is interesting. Write to me and I answer the same day.',
       email: 'Email me',
       cv: 'Download CV',
       linkedin: 'LinkedIn',
@@ -777,7 +778,7 @@ export const content = {
     },
 
     footer: {
-      tagline: 'Founder of Zakumi Estudio · Full Stack & AI Engineer · Bogotá, Colombia',
+      tagline: 'Founder of Zakumi Estudio · Forward Deployed & AI Engineer · Bogotá, Colombia',
       rights: 'All rights reserved.',
       built: 'Built with React, GSAP and React Bits.'
     }
