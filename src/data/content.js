@@ -164,7 +164,7 @@ export const content = {
       titleAccent: 'hacen crecer negocios.',
       titleB: '',
       roles: ['Forward Deployed Engineer', 'AI / LLM Engineer', 'Full Stack Engineer'],
-      lede: 'Trabajo directo con el cliente: entiendo el problema, construyo la solución con IA y la dejo funcionando en producción. Hoy lo hago como independiente: un agente de IA por WhatsApp para una corredora de seguros, y sitios web y automatizaciones para otros negocios. Antes construí plataformas de IA para salud y educación con Nebula, ConsiliumBots y la Pontificia Universidad Javeriana.',
+      lede: 'Trabajo directo con el cliente: entiendo el problema, construyo la solución con IA y la dejo funcionando en producción. Hoy lo hago en Zakumi Estudio, como freelance: un agente de IA por WhatsApp para una corredora de seguros, y sitios web y automatizaciones para otros negocios. Antes construí plataformas de IA para salud y educación con Nebula, ConsiliumBots y la Pontificia Universidad Javeriana.',
       ctaWork: 'Ver el trabajo',
       ctaTalk: 'Hablemos',
       available: 'Abierto a roles FDE e IA · remoto',
@@ -184,7 +184,7 @@ export const content = {
       eyebrow: 'Perfil',
       title: 'Mi trabajo es que algo exista.',
       reveal:
-        'Un agente que atiende por WhatsApp a los clientes de una aseguradora y les agenda la cita. Un agente que llama por teléfono y actualiza una base de datos. Un sistema que convierte una consulta médica en una nota clínica. Un constructor de encuestas detrás de una investigación de Yale con la Javeriana. Escribo el código y además decido qué hay que construir: elijo la tecnología después de entender el problema, nunca antes.',
+        'Un agente que llama por teléfono y actualiza una base de datos. Un agente que atiende por WhatsApp a los clientes de una aseguradora y les agenda la cita. Un sistema que convierte una consulta médica en una nota clínica. Un constructor de encuestas detrás de una investigación de Yale con la Javeriana. Escribo el código y además decido qué hay que construir: elijo la tecnología después de entender el problema, nunca antes.',
       body: [
         'Soy ingeniero full stack en TypeScript y Python, especializado en llevar modelos de lenguaje a producción de verdad: con límites de gasto, trazas, versionado de prompts, permisos por fila y un plan para cuando el proveedor se cae.',
         'He trabajado en salud digital (FHIR/HL7, transcripción clínica), en investigación educativa con universidades e instituciones públicas, en fintech y directo con negocios: seguros, mentoría y seguridad electrónica. En todos los casos me tocó lo mismo: entender el negocio, decidir la arquitectura, escribirla y sostenerla.',
@@ -200,7 +200,7 @@ export const content = {
       facts: [
         ['Base', 'Bogotá, Colombia · remoto'],
         ['Idiomas', 'Español nativo · Inglés C1'],
-        ['Hoy', 'Independiente, busco equipo'],
+        ['Hoy', 'Freelance en Zakumi Estudio, busco equipo'],
         ['Disponible', 'Forward Deployed / ingeniería de IA']
       ]
     },
@@ -286,10 +286,10 @@ export const content = {
         ]
       },
       zakumi: {
-        role: 'Proyecto propio',
+        role: 'Diseño y construcción del agente y su panel',
         tagline: 'Zak, un agente de IA por WhatsApp',
         summary:
-          'Un proyecto propio donde construyo y pruebo mi agente de punta a punta. Zak contesta por WhatsApp, explica los servicios y agenda la asesoría.',
+          'Zak es el agente de Zakumi Estudio, y lo construí de punta a punta. Contesta por WhatsApp, explica los servicios y agenda la asesoría.',
         highlights: [
           'Agente en Python (Flask, PostgreSQL, Claude) con paso a humano y más de 250 pruebas automáticas.',
           'Consola del bot: editor de prompts con diff lado a lado y rollback, chat de pruebas, semáforo de salud y apagado de emergencia.',
@@ -344,8 +344,9 @@ export const content = {
       items: [
         {
           period: '2026 — hoy',
-          org: 'Independiente',
-          note: 'directo con cada cliente',
+          logo: '/logos/zakumi.webp',
+          org: 'Zakumi Estudio',
+          note: 'freelance',
           role: 'Forward Deployed Engineer',
           body: 'Vantia Seguros: agente de IA por WhatsApp dentro del trabajo diario de los asesores. Latino Business Accelerator y Armoniza tu Riqueza: formularios, ventas y seguimiento conectados al CRM. Colvag Security: sitio web que lleva cada consulta a WhatsApp.',
           tags: ['Agentes de IA', 'WhatsApp', 'CRM', 'Automatización']
@@ -483,7 +484,7 @@ export const content = {
       titleAccent: 'help businesses grow.',
       titleB: '',
       roles: ['Forward Deployed Engineer', 'AI / LLM Engineer', 'Full Stack Engineer'],
-      lede: 'I work directly with customers: I find the real problem, build the AI solution and keep it running in production. Today I do it independently: a WhatsApp AI agent for an insurance broker, plus websites and automations for other businesses. Before that I built AI platforms for health and education with Nebula, ConsiliumBots and Pontificia Universidad Javeriana.',
+      lede: 'I work directly with customers: I find the real problem, build the AI solution and keep it running in production. Today I do it at Zakumi Estudio, as a freelancer: a WhatsApp AI agent for an insurance broker, plus websites and automations for other businesses. Before that I built AI platforms for health and education with Nebula, ConsiliumBots and Pontificia Universidad Javeriana.',
       ctaWork: 'See the work',
       ctaTalk: "Let's talk",
       available: 'Open to FDE & AI roles · remote',
@@ -503,7 +504,7 @@ export const content = {
       eyebrow: 'About',
       title: 'My job is to make things exist.',
       reveal:
-        'An agent that serves an insurance broker’s customers over WhatsApp and books their appointment. An agent that calls people on the phone and updates a database. A system that turns a doctor visit into a clinical note. A survey engine behind a Yale research study with Universidad Javeriana. I write the code, and I also decide what needs building: I pick the technology after I understand the problem, never before.',
+        'An agent that calls people on the phone and updates a database. An agent that serves an insurance broker’s customers over WhatsApp and books their appointment. A system that turns a doctor visit into a clinical note. A survey engine behind a Yale research study with Universidad Javeriana. I write the code, and I also decide what needs building: I pick the technology after I understand the problem, never before.',
       body: [
         'I am a full stack engineer in TypeScript and Python, specialised in taking language models to real production: with spend caps, traces, prompt versioning, row-level permissions and a plan for when the provider goes down.',
         'I have worked in digital health (FHIR/HL7, clinical transcription), in education research with universities and public institutions, in fintech, and directly with businesses in insurance, mentoring and electronic security. Every time the job was the same: understand the business, decide the architecture, write it, keep it alive.',
@@ -519,7 +520,7 @@ export const content = {
       facts: [
         ['Based in', 'Bogotá, Colombia · remote'],
         ['Languages', 'Spanish native · English C1'],
-        ['Now', 'Independent, looking for a team'],
+        ['Now', 'Freelance at Zakumi Estudio, looking for a team'],
         ['Available for', 'Forward Deployed / AI engineering']
       ]
     },
@@ -605,10 +606,10 @@ export const content = {
         ]
       },
       zakumi: {
-        role: 'Personal project',
+        role: 'Design and build of the agent and its panel',
         tagline: 'Zak, an AI agent on WhatsApp',
         summary:
-          'A personal project where I build and test my own agent end to end. Zak answers over WhatsApp, explains the services and books the consultation.',
+          'Zak is Zakumi Estudio’s agent, and I built it end to end. It answers over WhatsApp, explains the services and books the consultation.',
         highlights: [
           'Agent in Python (Flask, PostgreSQL, Claude) with human handoff and more than 250 automated tests.',
           'Bot console: prompt editor with side-by-side diff and rollback, test chat, health indicator and emergency shutdown.',
@@ -663,8 +664,9 @@ export const content = {
       items: [
         {
           period: '2026 — now',
-          org: 'Independent',
-          note: 'directly with each client',
+          logo: '/logos/zakumi.webp',
+          org: 'Zakumi Estudio',
+          note: 'freelance',
           role: 'Forward Deployed Engineer',
           body: 'Vantia Seguros: a WhatsApp AI agent inside the advisors’ daily work. Latino Business Accelerator and Armoniza tu Riqueza: forms, sales and follow-up connected to the CRM. Colvag Security: website that turns each enquiry into a WhatsApp message.',
           tags: ['AI agents', 'WhatsApp', 'CRM', 'Automation']
