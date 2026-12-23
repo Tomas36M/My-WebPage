@@ -3,7 +3,7 @@
 
 <head>
   <meta charset="utf-8" />
-  <title>Tomás Munévar Escalante — CV</title>
+  <title>Tomás Munévar — CV</title>
   <link
     href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap"
     rel="stylesheet" />
@@ -88,7 +88,7 @@
       line-height: 24pt;
       letter-spacing: 0.9pt;
       /* A sangre completa: se extiende sobre el margen de la página. */
-      margin: 10pt -49.7pt 0;
+      margin: 8pt -49.7pt 0;
       padding: 3pt 49.7pt 3pt 49.7pt;
     }
 
@@ -151,8 +151,10 @@
 
     .skills {
       display: flex;
-      gap: 40pt;
-      margin: 12pt 0 0 34pt;
+      /* Cuatro columnas: con tres, la entrada nueva de MindMarks empujaba
+         las referencias a una tercera página. */
+      gap: 18pt;
+      margin: 12pt 0 0 20pt;
     }
 
     .skills ul {
@@ -165,6 +167,11 @@
       padding-left: 14pt;
       line-height: 13.6pt;
       text-align: left;
+    }
+
+    /* La última columna lleva los nombres largos: más ancha para que no partan. */
+    .skills ul:last-child {
+      flex: 1.7;
     }
 
     .skills li::before {
@@ -204,7 +211,7 @@
     .ref__link {
       display: block;
       margin-top: 1.5pt;
-      font-size: 8pt;
+      font-size: 7.5pt;
       line-height: 10pt;
       color: #444;
       text-decoration: none;
@@ -215,16 +222,15 @@
 
 <body>
   <div class="page">
-    <div class="name">TOMÁS MUNÉVAR ESCALANTE</div>
+    <div class="name">TOMÁS MUNÉVAR</div>
     <div class="contact">Bogota, Colombia | tomasmunevar36@gmail.com | www.tomasmunevaresca.com</div>
 
-    <div class="role">FULL STACK DEVELOPER</div>
+    <div class="role">FORWARD DEPLOYED ENGINEER | FULL STACK &amp; AI</div>
     <p class="summary">
-      Full Stack Developer specializing in TypeScript (Next.js / NestJS / React) with 4+ years of professional
-      experience. Proven track record building AI-powered platforms with LLM integrations (LangChain, OpenAI,
-      Anthropic, Gemini), voice agents and transcription (Deepgram, ElevenLabs), and document processing pipelines.
-      Experienced in cloud infrastructure (Azure, AWS, GCP, Docker), healthcare interoperability (FHIR/HL7), and
-      payment gateway integrations. Available for new opportunities and freelance projects.
+      Forward deployed engineer who works directly with customers to turn unclear business problems into AI systems
+      running in production. 4+ years building software with TypeScript (Next.js, NestJS, React) and Python: LLM agents
+      (Claude, OpenAI, Gemini, LangChain), voice AI (ElevenLabs, Deepgram), and integrations with CRMs, payments, SSO and
+      health records (FHIR/HL7) on Azure, AWS and GCP. Native Spanish, C1 English, US time zones.
     </p>
 
     <div class="band">WORK EXPERIENCE</div>
@@ -236,10 +242,23 @@
           <span class="entry__date">Jun 2026 - Present</span>
         </div>
         <ul>
-          <li>Run my own software agency: WhatsApp AI agents, websites and CRM for businesses in Colombia and the US.</li>
+          <li>Work directly with customers from discovery to production: scope the problem, build the AI agent or integration, deploy it and support it. Clients in Colombia and the US.</li>
+          <li>Built Zak, a multi-tenant WhatsApp AI agent in Python (Flask, PostgreSQL, Claude) with prompt versioning and rollback, prompt caching to control cost, human handoff and 250+ automated tests.</li>
           <li>Shipped a production WhatsApp AI agent for an insurance broker: quoting, a five-step claims flow across 13 insurance lines, Google Meet booking in the CRM calendar, and automatic human handoff.</li>
           <li>Built and launched Detallazo, a product of my own: interactive web gifts with letters written by Claude and online payments (Next.js 16, Supabase, Wompi).</li>
           <li>Developed the admin control centre (Next.js 16, Supabase, Vercel): a Google Places prospecting map, a CRM pipeline that writes automatic notes via database triggers, and a bot console with prompt diff and rollback.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry__head">
+          <span class="entry__title">Full Stack &amp; AI Engineer | MindMarks</span>
+          <span class="entry__date">Oct 2026 - Dec 2026</span>
+        </div>
+        <ul>
+          <li>Engineered for the agency's clients: Grupo EDCI (Fácil Credit, Fácil Home), Vantia Seguros, Instaseg, Armoniza tu Riqueza and Trova.</li>
+          <li>Built WhatsApp AI agents connected to the CRM: loan pre-qualification for Fácil Credit (Panama) and an insurance assistant for Vantia Seguros, both with human handoff.</li>
+          <li>Set up CRM pipelines and automations (contact imports, Hotmart purchase and abandoned-cart flows, tagged WhatsApp leads) and did technical SEO and Core Web Vitals work for Trova (Orlando, US).</li>
         </ul>
       </div>
 
@@ -261,7 +280,7 @@
       <div class="entry">
         <div class="entry__head">
           <span class="entry__title">Full Stack Developer | Product Manager | Nebula Medical</span>
-          <span class="entry__date">Aug 2025 - Apr 2026</span>
+          <span class="entry__date">May 2025 - Apr 2026</span>
         </div>
         <ul>
           <li>Built Scribe, an AI-powered clinical documentation platform integrating multiple LLM providers (OpenAI,
@@ -272,20 +291,17 @@
           <li>Migrated file storage to Azure Blob Storage, integrated Azure Communication Email, and built enterprise
             authentication with Clerk and Azure Entra ID (MSAL) for social login and organizational SSO; containerized
             services with Docker and managed infrastructure with Terraform.</li>
-          <li>Built pixel-perfect, responsive interfaces with Next.js App Router, React 19, Tailwind CSS 4, and Framer
-            Motion for smooth UI animations across the clinical platform</li>
         </ul>
       </div>
 
       <div class="entry">
         <div class="entry__head">
           <span class="entry__title">Frontend Developer | Crowdi</span>
-          <span class="entry__date">Apr 2025 - Aug 2025</span>
+          <span class="entry__date">Mar 2025 - Jun 2025</span>
         </div>
         <ul>
           <li>Development of UI components and pages for a fintech platform using React and TypeScript.</li>
           <li>Implemented responsive interfaces following design specs with Tailwind CSS.</li>
-          <li>Collaborated within an agile team with iterative delivery cycles and peer code reviews.</li>
         </ul>
       </div>
 
@@ -304,7 +320,7 @@
       <div class="entry">
         <div class="entry__head">
           <span class="entry__title">Teacher Assistant | Soy Henry Bootcamp</span>
-          <span class="entry__date">Jan 2025 - May 2025</span>
+          <span class="entry__date">Jan 2025 - Apr 2025</span>
         </div>
         <ul>
           <li>Technical mentor for bootcamp students, troubleshooting issues with different technologies</li>
@@ -315,12 +331,11 @@
       <div class="entry">
         <div class="entry__head">
           <span class="entry__title">Frontend Developer | MindMarks</span>
-          <span class="entry__date">Nov 2023 - Mar 2024</span>
+          <span class="entry__date">Dec 2022 - Nov 2024</span>
         </div>
         <ul>
           <li>Collaborated in an agile team to build a finance blog for Davivienda</li>
           <li>Participated in code reviews and followed Git Flow practices to ensure clean, version-controlled code.</li>
-          <li>React, JavaScript, HTML5, CSS3, Git, Agile/Scrum</li>
         </ul>
       </div>
 
@@ -329,35 +344,36 @@
          column-count las reequilibra por altura y los mueve de sitio. -->
     <div class="skills">
       <ul>
-        <li>HTML5</li>
-        <li>CSS3</li>
+        <li>Python / Flask</li>
+        <li>SQL</li>
         <li>JavaScript</li>
         <li>TypeScript</li>
         <li>React.js</li>
         <li>Next.js</li>
         <li>Tailwind CSS</li>
-        <li>Figma</li>
-        <li>Express</li>
-        <li>Clerk / Entra</li>
-        <li>Cron Jobs</li>
+        <li>REST APIs</li>
       </ul>
       <ul>
+        <li>Clerk / Entra</li>
+        <li>Cron Jobs</li>
         <li>Node.js</li>
         <li>Express.js</li>
         <li>NestJS</li>
         <li>PostgreSQL</li>
         <li>MongoDB</li>
-        <li>/Prisma</li>
+        <li>Prisma</li>
+      </ul>
+      <ul>
         <li>TypeORM</li>
         <li>JWT</li>
         <li>OAuth2</li>
         <li>Docker</li>
         <li>FHIR / HL7</li>
-      </ul>
-      <ul>
         <li>Swagger</li>
         <li>gRPC</li>
         <li>Zod</li>
+      </ul>
+      <ul>
         <li>LangChain</li>
         <li>LangSmith</li>
         <li>Braintrust</li>
@@ -365,7 +381,6 @@
         <li>Deepgram</li>
         <li>Azure / AWS</li>
         <li>Git / GitHub / GitLab</li>
-        <li>Cron Jobs</li>
       </ul>
     </div>
 
@@ -392,7 +407,6 @@
         <ul>
           <li>Learned fundamental programming concepts through practical exercises</li>
           <li>Developed problem-solving skills with basic algorithms and data structures</li>
-          <li>Gained collaboration experience through pair programming sessions</li>
         </ul>
       </div>
 
