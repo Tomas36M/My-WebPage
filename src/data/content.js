@@ -400,7 +400,7 @@ export const content = {
           tags: ['MERN', 'Mentoría', 'Code review']
         },
         {
-          period: '2023 — 2024',
+          period: '2022 — 2024',
           logo: '/logos/mindmarks.svg',
           org: 'MindMarks',
           note: 'para Davivienda',
@@ -721,7 +721,7 @@ export const content = {
           tags: ['MERN', 'Mentoring', 'Code review']
         },
         {
-          period: '2023 — 2024',
+          period: '2022 — 2024',
           logo: '/logos/mindmarks.svg',
           org: 'MindMarks',
           note: 'for Davivienda',
